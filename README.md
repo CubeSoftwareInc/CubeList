@@ -26,6 +26,13 @@ An open-source Android shopping companion designed to make everyday shopping mor
 
 ---
 
+
+<div align="center">
+  <h2>See CubeList in action</h2>
+  <img src="demo.gif" width="300" alt="CubeList demonstration">
+</div>
+
+
 ## 👋 What is CubeList?
 
 CubeList is a free and open-source Android application created to make shopping easier, smarter and more enjoyable.

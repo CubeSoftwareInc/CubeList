@@ -469,7 +469,12 @@ Qual idioma você quer usar?	আপনি কোন ভাষা ব্যবহ
 @Voz	বলুন চাপুন, পণ্যের নাম বলুন, লেখা ঠিক করে দেখুন।
 @Scanner	বারকোড স্ক্যান বা লিখুন। যোগের আগে পণ্য ও পরিমাণ দেখুন।
 @Identificar produto	স্থানীয় তালিকা ও অনলাইনে Open Food Facts দেখুন। নাম না পেলে লিখুন।
-@Receitas	স্থানীয় রেসিপি নিন বা অনলাইনে খুঁজুন। উপকরণ ও নোটে পরিমাণ দেখুন।
+@Receitas	স্থানীয় রেসিপি নিন বা অনলাইনে খুঁজুন। উপকরণ ও নোটে পরিমাণ দেখুন। CubeList আপনার ডিভাইসে অনলাইন রেসিপি অনুবাদ করতে Google অনুবাদ ব্যবহার করে।
+Pesquisar e traduzir com o Google	খুঁজুন ও Google দিয়ে অনুবাদ করুন
+Traduzir com o Google	Google দিয়ে অনুবাদ করুন
+Mostrar tradução do Google	Google-এর অনুবাদ দেখুন
+Google Tradutor	Google অনুবাদ
+Tradução automática pelo Google Tradutor	Google অনুবাদ দিয়ে স্বয়ংক্রিয় অনুবাদ
 @Descontar o que já tenho	স্থানীয় রেসিপিতে মজুত বাদ যায়। অনলাইনের রেসিপি নিজে দেখুন।
 @Despensa	+ ও − দিয়ে মজুত বদলান। পণ্যে চাপ দিয়ে মেয়াদ ও সীমা দিন।
 @Produto na despensa	সর্বনিম্ন ও লক্ষ্য দিন। ১টি থাকলে আর ৩টি চাইলে পরামর্শ হবে ২টি।

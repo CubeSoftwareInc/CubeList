@@ -31,8 +31,15 @@ import androidx.compose.ui.unit.sp
         onDismissRequest=close,
         title={UiText(topic,fontSize=20.sp,fontWeight=FontWeight.SemiBold)},
         text={
-            Text(LocalLanguage.current.help(topic),Modifier.verticalScroll(rememberScrollState()),
-                fontSize=16.sp,lineHeight=23.sp,color=ink)
+            val links=androidx.compose.ui.platform.LocalUriHandler.current
+            Column(Modifier.verticalScroll(rememberScrollState())){
+                Text(LocalLanguage.current.help(topic),fontSize=16.sp,lineHeight=23.sp,color=ink)
+                if(topic=="Receitas"){
+                    SoundTextButton({runCatching{links.openUri("https://translate.google.com/")}}){
+                        UiText("Google Tradutor")
+                    }
+                }
+            }
         },
         confirmButton={SoundTextButton(close){UiText("Entendi")}},
         containerColor=bg, titleContentColor=ink

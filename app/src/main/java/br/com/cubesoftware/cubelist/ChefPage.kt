@@ -95,7 +95,12 @@ import android.net.Uri
     Scrolling{
         if(p.on("Consultas online") && picked.isEmpty()){
             Field(query,"Buscar na internet"){query=it}
-            ButtonMain(if(busy)"Pesquisando…" else "Pesquisar",query.isNotBlank()&&!busy){find(query)}
+            val searchButton=when{
+                busy -> "Pesquisando…"
+                language.code=="en" -> "Pesquisar"
+                else -> "Pesquisar e traduzir com o Google"
+            }
+            ButtonMain(searchButton,query.isNotBlank()&&!busy){find(query)}
             Label(if(language.code=="en")"TheMealDB" else "TheMealDB · "+ui("Use Wi-Fi para baixar a tradução."))
             SoundTextButton({
                 runCatching{ctx.startActivity(Intent(Intent.ACTION_VIEW,Uri.parse("https://www.google.com/search?q="+urlPart(language.text("Receita")+ " "+query.trim()+" "+language.text("Ingredientes")))))}.onFailure{error="Navegador indisponível."}
@@ -108,7 +113,9 @@ import android.net.Uri
             results?.let{found->
                 if(found.originals.isNotEmpty())Heading("Resultados")
                 found.originals.forEachIndexed{index,recipe->
-                    Entry(found.titles[index],Icons.Outlined.RestaurantMenu,ui("Ver ingredientes"),raw=true){select(recipe)}
+                    val action=if(language.code=="en")"Ver ingredientes" else "Traduzir com o Google"
+                    Entry(found.titles[index],Icons.Outlined.RestaurantMenu,ui(action),raw=true){select(recipe)}
+                    if(found.titles[index]!=recipe.name)GoogleTranslationBadge()
                 }
             }
             Heading("Disponíveis offline")
@@ -131,12 +138,13 @@ import android.net.Uri
                         Action(Icons.Outlined.Add,"Aumentar porções"){picked=picked.toMutableList().apply{set(idx,r to minOf(80,count+1))}}
                     }
                 }else{
+                    if(r.googleTranslated)GoogleTranslationBadge()
                     if(translationNotice.isNotBlank()){
                         Label(translationNotice,color=accent)
-                        selectedOriginal?.let{raw->SoundTextButton({select(raw)}){UiText("Tentar traduzir de novo")}}
+                        selectedOriginal?.let{raw->SoundTextButton({select(raw)}){UiText("Traduzir com o Google")}}
                     }
                     if(translated!=null && language.code!="en")SoundTextButton({showOriginal=!showOriginal}){
-                        UiText(if(showOriginal)"Mostrar tradução" else "Ver texto original")
+                        UiText(if(showOriginal)"Mostrar tradução do Google" else "Ver texto original")
                     }
                     SoundTextButton({runCatching{ctx.startActivity(Intent(Intent.ACTION_VIEW,Uri.parse(r.source)))}}){UiText("Ver receita original")}
                     Label("Confira as medidas nas observações.")
@@ -154,7 +162,10 @@ import android.net.Uri
                 if(r.instructions.isNotBlank()){
                     var showInstructions by remember(r.name){mutableStateOf(false)}
                     SoundTextButton({showInstructions=!showInstructions}){UiText(if(showInstructions)"Ocultar preparo" else "Ver dicas e modo de preparo")}
-                    if(showInstructions)Label(r.instructions,raw=true)
+                    if(showInstructions){
+                        if(r.googleTranslated)GoogleTranslationBadge()
+                        Label(r.instructions,raw=true)
+                    }
                 }
                 Line()
             }

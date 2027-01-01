@@ -60,6 +60,7 @@ typealias TranslateText=suspend (String)->String?
 suspend fun translateRecipe(original:Recipe,language:Language=Language("pt"),translate:TranslateText):TranslatedRecipe{
     if(original.source.isBlank() || original.translated)return TranslatedRecipe(original,false)
     var partial=false
+    var usedGoogle=false
     suspend fun words(value:String):String {
         if(value.isBlank())return value
         val result=translate(value)?.trim()
@@ -67,6 +68,7 @@ suspend fun translateRecipe(original:Recipe,language:Language=Language("pt"),tra
             partial=true
             return value
         }
+        if(result!=value)usedGoogle=true
         return result
     }
     val title=words(original.name)
@@ -99,6 +101,6 @@ suspend fun translateRecipe(original:Recipe,language:Language=Language("pt"),tra
     for(line in instructions.lines()){
         lines.add(words(line))
     }
-    val final=original.copy(name=title,ingredients=ingredients,instructions=lines.joinToString("\n"),translated=true)
+    val final=original.copy(name=title,ingredients=ingredients,instructions=lines.joinToString("\n"),translated=true,googleTranslated=usedGoogle)
     return TranslatedRecipe(final,partial)
 }

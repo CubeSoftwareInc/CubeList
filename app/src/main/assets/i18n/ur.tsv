@@ -469,7 +469,12 @@ Qual idioma você quer usar?	آپ کون سی زبان استعمال کرنا �
 @Voz	بولیں دبائیں، اشیا بتائیں، متن درست کر کے دیکھیں۔
 @Scanner	بارکوڈ اسکین یا درج کریں۔ شامل کرنے سے پہلے چیز اور مقدار دیکھیں۔
 @Identificar produto	مقامی فہرست اور آن لائن Open Food Facts میں تلاش کریں۔ نام نہ ملے تو درج کریں۔
-@Receitas	مقامی ترکیب منتخب کریں یا آن لائن تلاش کریں۔ اجزا اور نوٹ میں مقدار دیکھیں۔
+@Receitas	مقامی ترکیب منتخب کریں یا آن لائن تلاش کریں۔ اجزا اور نوٹ میں مقدار دیکھیں۔ CubeList آپ کے آلے پر آن لائن تراکیب کا ترجمہ کرنے کے لیے Google ترجمہ استعمال کرتا ہے۔
+Pesquisar e traduzir com o Google	تلاش کریں اور Google سے ترجمہ کریں
+Traduzir com o Google	Google سے ترجمہ کریں
+Mostrar tradução do Google	Google کا ترجمہ دکھائیں
+Google Tradutor	Google ترجمہ
+Tradução automática pelo Google Tradutor	Google ترجمہ کے ذریعے خودکار ترجمہ
 @Descontar o que já tenho	مقامی ترکیب میں ذخیرہ منہا ہوتا ہے۔ آن لائن ترکیب خود دیکھیں۔
 @Despensa	+ اور − سے ذخیرہ بدلیں۔ چیز دبا کر میعاد اور حد مقرر کریں۔
 @Produto na despensa	کم از کم مقدار اور ہدف طے کریں۔ 1 موجود ہو اور 3 چاہییں تو تجویز 2 ہوگی۔

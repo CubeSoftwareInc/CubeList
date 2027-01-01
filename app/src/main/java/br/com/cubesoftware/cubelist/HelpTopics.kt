@@ -25,7 +25,7 @@ val helpGroups = linkedMapOf(
         "Voz" to "Toque em Falar para abrir o ditado do Android. Diga “dois pacotes de arroz e três maçãs”. Continue ditando ou corrija o texto e toque em Revisar itens.",
         "Scanner" to "Aponte a câmera para o código de barras ou use Digitar código. Confira o produto e a quantidade antes de adicionar à lista ou à despensa.",
         "Identificar produto" to "O CubeList procura o código no catálogo do aparelho e, com Consultas online, no Open Food Facts. Se não encontrar, digite o nome.",
-        "Receitas" to "Escolha uma receita do app ou pesquise online. Toque em Revisar ingredientes para enviar os produtos à lista. Confira as medidas nos post-its das receitas online.",
+        "Receitas" to "Escolha uma receita do app ou pesquise online. Toque em Revisar ingredientes para enviar os produtos à lista. Confira as medidas nos post-its das receitas online. O CubeList usa o Google Tradutor para traduzir receitas no aparelho.",
         "Descontar o que já tenho" to "Para receitas do app, o CubeList desconta da compra as quantidades disponíveis na despensa. Nas receitas da internet, confira as medidas manualmente.",
         "Despensa" to "Registre o que tem em casa e ajuste o estoque com + e −. Toque no produto para definir a validade, o mínimo e a quantidade ideal.",
         "Produto na despensa" to "Em Avisar em, defina o mínimo. Em Estoque ideal, informe quanto quer ter em casa. Se tiver 1 pacote e o ideal for 3, a reposição será de 2.",

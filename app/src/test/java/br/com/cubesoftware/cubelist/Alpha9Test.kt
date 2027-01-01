@@ -43,6 +43,23 @@ class Alpha9Test {
         assertTrue(products[3].notes.first().text.contains("2 maços"))
     }
 
+    @Test fun attributionFollowsTranslatedProductsAndOlderListsStillLoad(){
+        val original=example()
+        val translated=runBlocking{
+            translateRecipe(original){if(it==original.name)"Frango cremoso" else it}
+        }
+        val product=translated.recipe.forPeople(1).first()
+        assertTrue(product.googleTranslated)
+        assertTrue(product.json().item().googleTranslated)
+        val legacy=product.json()
+        legacy.remove("googleTranslated")
+        assertFalse(legacy.item().googleTranslated)
+        assertFalse(original.forPeople(1).first().googleTranslated)
+        assertFalse(recipes.first().forPeople(1).first().googleTranslated)
+        val unavailable=runBlocking{translateRecipe(original){null}}
+        assertFalse(unavailable.recipe.forPeople(1).first().googleTranslated)
+    }
+
     @Test fun partialTranslationDoesNotInventNumbers(){
         val result=runBlocking{translateRecipe(example()){if(it=="2 bunches")"5 maços" else null}}
         assertTrue(result.partial)

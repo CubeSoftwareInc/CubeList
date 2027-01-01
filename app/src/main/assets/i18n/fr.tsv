@@ -1,0 +1,519 @@
+Idioma	Langue
+Idioma do sistema	Langue du système
+Ajustes	Réglages
+Ajuda	Aide
+Sobre	À propos
+Aparência	Apparence
+Papel	Papier
+Escuro	Sombre
+Barra inferior	Barre du bas
+Mostrar barra	Afficher la barre
+Nomes dos botões	Noms des boutons
+Estilo da barra	Style de la barre
+Ordem dos botões	Ordre des boutons
+Flutuante	Flottante
+Arredondada	Arrondie
+Minimalista	Minimaliste
+Restaurar padrão	Rétablir les valeurs
+Recursos	Fonctions
+Lista	Liste
+Listas	Listes
+Minhas listas	Mes listes
+Nova lista	Nouvelle liste
+Supermercado	Supermarché
+Compras	Courses
+Modo supermercado	Mode courses
+Sair do modo supermercado	Quitter le mode courses
+Opções da lista	Options de la liste
+Editar lista e orçamento	Modifier la liste et le budget
+Orçamento	Budget
+Orçamento (R$)	Budget (R$)
+Preços	Prix
+Adicionar à lista	Ajouter à la liste
+Adicionar	Ajouter
+Adicionar produtos	Ajouter des produits
+Adicionar produto	Ajouter un produit
+Novo produto	Nouveau produit
+Novo item	Nouvel article
+Editar produto	Modifier le produit
+Produto	Produit
+Quantidade	Quantité
+Nome	Nom
+Editar	Modifier
+Salvar	Enregistrer
+Confirmar	Confirmer
+Cancelar	Annuler
+Concluir	Terminer
+Continuar	Continuer
+Voltar	Retour
+Sair	Quitter
+Fechar	Fermer
+Pular	Passer
+Entendi	Compris
+Desfazer	Annuler
+Desfeito	Action annulée
+Todos	Tous
+Pendentes	À acheter
+Comprado	Acheté
+Finalizar compra	Terminer les courses
+Finalizar	Terminer
+Compartilhar	Partager
+Enviar lista	Envoyer la liste
+Colar	Coller
+Colar texto	Coller le texte
+Buscar	Rechercher
+Pesquisar	Rechercher
+Buscar na ajuda	Rechercher dans l’aide
+Limpar busca	Effacer la recherche
+Filtrar esta lista	Filtrer cette liste
+Produto, marca ou categoria	Produit, marque ou catégorie
+Revisar	Vérifier
+Revisar itens	Vérifier les articles
+Voltar à revisão	Revenir à la vérification
+Possível repetição	Doublon possible
+Histórico	Historique
+Compras anteriores	Achats précédents
+Próxima compra	Prochains achats
+Limpar lista	Vider la liste
+Limpar todos os itens	Tout effacer
+Excluir todos	Tout supprimer
+Excluir produto	Supprimer le produit
+Excluir lista	Supprimer la liste
+Limpar toda a lista?	Vider toute la liste ?
+Checklist	Cases à cocher
+Categorias	Catégories
+Categoria	Catégorie
+Subcategorias	Sous-catégories
+Subcategoria	Sous-catégorie
+Organização	Organisation
+Inteligente	Intelligent
+Manter grupos	Garder les groupes
+Simples	Simple
+Voz	Voix
+Scanner	Scanner
+Receitas	Recettes
+Receita	Recette
+Ingredientes	Ingrédients
+Despensa	Garde-manger
+Consultas online	Recherches en ligne
+Notificações	Notifications
+Post-its e efeitos	Notes et effets
+Post-its	Notes adhésives
+Post-it	Note adhésive
+Mural	Tableau
+Observação	Note
+Nova observação ou marca	Nouvelle note ou marque
+Novo post-it	Nouvelle note
+Colar post-it	Coller la note
+Remover post-it	Retirer la note
+Remover nota	Supprimer la note
+Cor do post-it	Couleur de la note
+Cor selecionada	Couleur choisie
+Fixação	Fixation
+Fita	Ruban
+Alfinete	Punaise
+Clipe	Trombone
+Nenhum	Aucune
+Largura	Largeur
+Altura mínima	Hauteur minimale
+Fonte	Taille du texte
+Inclinação	Inclinaison
+Animações	Animations
+Colagem	Effet de collage
+Física	Effets de mouvement
+Balanço	Balancement
+Balançar	Secouer
+Vibração	Vibration
+Sons	Sons
+Dicas automáticas	Conseils automatiques
+Tamanho do mascote	Taille de la mascotte
+Volume da fala	Volume de la voix
+Testar voz	Tester la voix
+Listas e compras	Listes et courses
+Ajustes da lista	Réglages de la liste
+Aparência e atalhos	Apparence et raccourcis
+Rever boas-vindas	Revoir l’introduction
+Mover para cima	Monter
+Mover para baixo	Descendre
+Estoque baixo	Stock faible
+Estoque ideal	Stock souhaité
+Produto na despensa	Produit en réserve
+Adicionar à despensa	Ajouter aux réserves
+Guardar na despensa	Stocker en réserve
+Remover da despensa	Retirer des réserves
+Na despensa	En réserve
+Na próxima compra	Sur la prochaine liste
+Usar para reposição da despensa	Utiliser pour le réassort
+Repor automaticamente ao atingir o mínimo	Réapprovisionner au minimum
+Quantidade atual	Quantité actuelle
+Avisar em	Alerte à
+Local	Emplacement
+Geladeira	Réfrigérateur
+Freezer	Congélateur
+Lavanderia	Buanderie
+Banheiro	Salle de bains
+Validade	Péremption
+Definir validade	Définir la date limite
+Remover validade	Retirer la date limite
+Avisar quantos dias antes?	Prévenir combien de jours avant ?
+Vencido	Périmé
+Vence hoje	Expire aujourd’hui
+Vence em # dias	Jours avant expiration : #
+Cadastrar produto	Ajouter un produit
+O que você tem em casa?	Qu’avez-vous chez vous ?
+Descontar o que já tenho	Déduire les réserves
+Escanear	Scanner
+Escanear novamente	Scanner à nouveau
+Ler código	Lire le code
+Digitar código	Saisir le code
+Código de barras	Code-barres
+Identificar produto	Identifier le produit
+Lanterna	Lampe
+Permitir câmera	Autoriser la caméra
+Catálogo local	Catalogue local
+Unidades	Unités
+Ditar	Dicter
+Ditar lista	Dicter la liste
+Falar	Parler
+Continuar ditando	Continuer à dicter
+Texto reconhecido	Texte reconnu
+Limpar texto	Effacer le texte
+Diga os produtos da lista	Dictez les produits de la liste
+Clima	Météo
+Clima e compras	Météo et courses
+Cidade no Brasil	Ville au Brésil
+Ver temperatura	Voir la température
+Usar localização aproximada	Utiliser la position approximative
+Refrigerados por último	Produits frais en dernier
+Deixar refrigerados por último	Produits frais en dernier
+Consultando clima…	Météo en cours…
+Consultas online desativadas.	Recherches en ligne désactivées.
+# itens	Articles : #
+# de # comprados	Achetés : # sur #
+# produtos · # alertas	Produits : # · Alertes : #
+# porções	Portions : #
+# itens adicionados	Ajoutés : #
+# itens marcados. Os demais ficam na lista.	Cochés : #. Le reste reste sur la liste.
+Busca: #	Recherche : #
+Recolher #	Réduire #
+Finalizar compra · #	Terminer les courses · #
+Total registrado: #	Total enregistré : #
+Revisar # itens	Vérifier les articles : #
+Revisar · # itens	Vérifier · #
+Revisar # ingredientes	Vérifier les ingrédients : #
+Nova lista: #. Confira os produtos e as marcações antes de importar.	Nouvelle liste : #. Vérifiez les articles et les coches avant l’importation.
+Destino: #. Toque em um item para editar.	Liste : #. Touchez un article pour le modifier.
+Remover #	Retirer #
+Tirar #	Retirer #
+Categoria · #	Catégorie · #
+Preço por # (R$)	Prix par # (R$)
+Os # itens de #, incluindo os post-its, serão removidos. As outras listas e a despensa não serão alteradas.	Les # articles de # et leurs notes seront supprimés. Les autres listes et les réserves ne changeront pas.
+Próxima compra: #	Prochaine liste : #
+Próxima compra · #	Prochains achats · #
+Validade: #	Expiration : #
+Diminuir #	Réduire #
+Aumentar #	Augmenter #
+Adicionado a #	Ajouté à #
+Informações sobre #	À propos de #
+Sua lista está vazia.	Votre liste est vide.
+Nada pendente.	Tout est acheté.
+Nenhum item encontrado.	Aucun article trouvé.
+Nenhuma compra finalizada.	Aucun achat terminé.
+Reutilizar na lista atual	Réutiliser dans la liste actuelle
+Confirmar exclusão da lista	Confirmer la suppression
+Digite ou cole aqui	Tapez ou collez ici
+Uma linha por produto, sem categorias.	Un produit par ligne, sans catégories.
+Cadastrar manualmente	Ajouter manuellement
+Importar como nova lista	Importer comme nouvelle liste
+Lista limpa	Liste vidée
+Lista excluída	Liste supprimée
+Lista importada	Liste importée
+Compra finalizada	Courses terminées
+Ordem atualizada	Ordre mis à jour
+Item atualizado	Article mis à jour
+Item adicionado	Article ajouté
+Item excluído	Article supprimé
+Produto removido	Produit retiré
+Post-it removido	Note retirée
+Estoque atualizado	Stock mis à jour
+Despensa atualizada	Réserves mises à jour
+Não foi possível salvar.	Enregistrement impossible.
+Não foi possível abrir os dados. O arquivo foi preservado.	Données illisibles. Le fichier a été conservé.
+Oi! Eu sou o ListAssistant.	Bonjour ! Je suis ListAssistant.
+Ajudo com sua lista, economia e clima.	Je vous aide à faire la liste, à économiser et à vérifier la météo.
+Toque em mim para uma dica. No modo supermercado, eu desapareço.	Touchez-moi pour un conseil. Je me cache en mode courses.
+Abrir minha lista	Ouvrir ma liste
+Conhecer o CubeList	Découvrir CubeList
+Continuar sem o assistente	Continuer sans assistant
+Fechar dica	Fermer le conseil
+ListAssistant. Toque para ver uma dica.	ListAssistant. Touchez pour un conseil.
+ListAssistant. Repetir apresentação	ListAssistant. Rejouer la présentation
+Reveja o guia em Ajustes → Ajuda.	Retrouvez le guide dans Réglages → Aide.
+Guia de boas-vindas	Guide de bienvenue
+Conheça os recursos	Découvrir les fonctions
+Nenhum resultado.	Aucun résultat.
+Boas-vindas ao CubeList!	Bienvenue dans CubeList !
+Da receita ao mercado	De la recette au marché
+Deixe o app do seu jeito	Personnalisez l’application
+Toque no ⓘ para ver uma dica.	Touchez ⓘ pour un conseil.
+Digite ou cole: arroz 5 kg, leite 2 L, café.	Saisissez ou collez : 5 kg de riz, 2 L de lait, café.
+Escaneie ou digite o código.	Scannez ou saisissez le code.
+Separe as compras por loja ou ocasião.	Créez une liste par magasin ou occasion.
+Revise os ingredientes antes de adicionar.	Vérifiez les ingrédients avant de les ajouter.
+Controle o estoque e a validade.	Suivez le stock et la péremption.
+Anote a marca ou o sabor.	Notez la marque ou le parfum.
+Toque no produto para marcar.	Touchez un produit pour le cocher.
+Os produtos não marcados continuam na sua lista.	Les articles non cochés restent sur la liste.
+Salve as mudanças ao concluir.	Terminez pour enregistrer les modifications.
+Toque em “Adicionar à lista” para começar!	Touchez « Ajouter à la liste » pour commencer !
+Toque no microfone para começar.	Touchez le micro pour commencer.
+Trecho salvo.	Extrait enregistré.
+Ditado encerrado.	Dictée terminée.
+Ditado indisponível. Digite o texto.	Dictée indisponible. Saisissez le texte.
+Alternativas	Autres propositions
+Trecho atualizado.	Texte mis à jour.
+O serviço de voz do aparelho pode usar a internet.	Le service vocal peut utiliser Internet.
+A imagem não é enviada.	L’image n’est pas envoyée.
+Câmera indisponível. Digite o código.	Caméra indisponible. Saisissez le code.
+Aponte para o código de barras.	Visez le code-barres.
+Digite os números do código.	Saisissez les chiffres du code.
+Informe o nome do produto.	Saisissez le nom du produit.
+Consultando Open Food Facts…	Recherche dans Open Food Facts…
+Open Food Facts · confira a embalagem	Open Food Facts · vérifiez l’emballage
+Informe uma cidade.	Indiquez une ville.
+Cidade ou conexão indisponível.	Ville ou connexion indisponible.
+Open-Meteo · Localização só a pedido.	Open-Meteo · Position uniquement sur demande.
+O estoque ideal deve ser maior que o mínimo.	Le stock souhaité doit dépasser le minimum.
+Adicione um produto à lista para criar um post-it.	Ajoutez un produit pour créer une note.
+Ative Sons para ouvir o assistente.	Activez les sons pour entendre l’assistant.
+Notificações não autorizadas.	Notifications non autorisées.
+Remova um botão para adicionar outro.	Retirez un bouton pour en ajouter un autre.
+Receita não encontrada.	Recette introuvable.
+Use Wi-Fi ou pesquise em inglês.	Utilisez le Wi-Fi ou cherchez en anglais.
+Use Wi-Fi para baixar a tradução.	Téléchargez le modèle de traduction en Wi-Fi.
+Verifique a conexão.	Vérifiez la connexion.
+Traduzindo ingredientes e preparo…	Traduction des ingrédients et des étapes…
+Tradução parcial. Confira os trechos no original.	Traduction partielle. Vérifiez l’original.
+Tradução indisponível.	Traduction indisponible.
+Buscar na internet	Chercher en ligne
+Pesquisando…	Recherche…
+Navegador indisponível.	Navigateur indisponible.
+Buscar receitas no navegador	Chercher des recettes dans le navigateur
+Não disponível offline: #	Indisponible hors ligne : #
+Resultados	Résultats
+Ver ingredientes	Voir les ingrédients
+Buscar receita	Chercher une recette
+Disponíveis offline	Disponibles hors ligne
+Diminuir porções	Moins de portions
+Aumentar porções	Plus de portions
+Tentar traduzir de novo	Réessayer la traduction
+Mostrar tradução	Afficher la traduction
+Ver texto original	Voir le texte original
+Ver receita original	Voir la recette originale
+Confira as medidas nas observações.	Vérifiez les quantités dans les notes.
+Ocultar preparo	Masquer la préparation
+Ver dicas e modo de preparo	Voir les conseils et la préparation
+Nenhum ingrediente disponível.	Aucun ingrédient disponible.
+Escolher outra receita	Choisir une autre recette
+Buscando receitas…	Recherche de recettes…
+Preparando tradução…	Préparation de la traduction…
+Traduzindo os títulos…	Traduction des titres…
+Medida	Mesure
+Dica da receita	Conseil de la recette
+Medida original	Mesure originale
+Dica da receita (original)	Conseil original
+Quantidade não informada; confira a receita.	Quantité non indiquée. Vérifiez la recette.
+Lasanha de carne moída	Lasagnes au bœuf
+Massa de lasanha	Feuilles de lasagne
+Carne moída	Bœuf haché
+Molho de tomate	Sauce tomate
+Muçarela	Mozzarella
+Presunto	Jambon
+Cebola	Oignon
+Alho	Ail
+Sal	Sel
+A gosto	Selon le goût
+Sorvete de morango	Glace à la fraise
+Morango	Fraise
+Leite condensado	Lait concentré sucré
+Creme de leite	Crème
+Chocolate	Chocolat
+Manteiga	Beurre
+Panqueca	Crêpe
+Leite	Lait
+Ovos	Œufs
+Farinha de trigo	Farine de blé
+Confira se a massa precisa de pré-cozimento.	Vérifiez si les pâtes doivent précuire.
+Reserve uma parte para gratinar.	Gardez-en un peu pour gratiner.
+Prefira morangos maduros. Seque antes de congelar.	Choisissez des fraises mûres et séchez-les avant de les congeler.
+Deixe gelar antes de bater.	Réfrigérez avant de fouetter.
+Use um pouco para untar as mãos.	Beurrez légèrement vos mains.
+un.	unité
+kg	kg
+g	g
+L	L
+ml	ml
+pct.	sachet
+cx.	boîte
+lata	boîte de conserve
+pote	pot
+dente	gousse
+maço	botte
+garrafa	bouteille
+dz.	douzaine
+Outros	Autres
+Mercearia	Épicerie
+Hortifruti	Fruits et légumes
+Frios e laticínios	Charcuterie et laitages
+Açougue	Boucherie
+Peixaria	Poissonnerie
+Congelados	Surgelés
+Padaria	Boulangerie
+Limpeza	Entretien
+Higiene	Hygiène
+Bebidas	Boissons
+Pets	Animaux
+Casa	Maison
+Grãos	Céréales
+Massas	Pâtes
+Molhos	Sauces
+Básicos	Produits de base
+Frutas	Fruits
+Verduras e legumes	Légumes
+Queijos e frios	Fromages et charcuterie
+Laticínios	Laitages
+Carnes	Viandes
+Peixes	Poissons
+Sobremesas	Desserts
+Pratos	Plats
+Pães	Pains
+Louças	Vaisselle
+Roupas	Linge
+Pessoal	Soins personnels
+Não alcoólicas	Sans alcool
+Outras	Autres
+Cuidados	Soins
+Utilidades	Articles ménagers
+Alimentação	Aliments pour animaux
+Localização aproximada	Position approximative
+Brigadeiro	Brigadeiro
+Tudo marcado!	Tout est coché !
+Você marcou os # itens. Quer finalizar a compra?	Articles cochés : #. Terminer les courses ?
+Falta só um	Il en reste un
+Ainda falta #.	Il manque #.
+Ver item	Voir l’article
+Progresso	Progression
+Você já marcou # de #. Faltam #!	Cochés : # sur #. Restants : #.
+A lista passou # do limite.	Dépassement de #.
+Ver orçamento	Voir le budget
+Já tem # na lista. Quer conferir?	# figure déjà dans la liste. Vérifier ?
+Conferir	Vérifier
+Você tem # de # em casa.	Chez vous : # de #.
+Ver estoque	Voir le stock
+Frios e congelados	Frais et surgelés
+Quer deixar os produtos refrigerados para o fim?	Mettre les produits frais à la fin ?
+Organizar	Trier
+Combina com a lista	À acheter ensemble
+Já tem # em casa?	Avez-vous déjà # chez vous ?
+Preencha o preço para acompanhar seu limite.	Saisissez le prix pour suivre votre budget.
+Informar preço	Saisir le prix
+Economia	Économies
+Agora faz # °C. Confira o clima antes de sair.	Il fait # °C. Vérifiez la météo avant de sortir.
+Está fazendo # °C. Deixe os frios e congelados para o fim das compras.	Il fait # °C. Achetez les produits frais et surgelés en dernier.
+Deixe os refrigerados e congelados para o fim das compras.	Achetez les produits frais et surgelés en dernier.
+Há indicação de chuva. Leve um guarda-chuva.	Pluie prévue. Prenez un parapluie.
+# °C agora.	Actuellement : # °C.
+Tudo marcado! Use Finalizar compra para guardar o que você comprou.	Tout est coché ! Terminez les courses pour les enregistrer.
+Sua lista passou do limite em #. Revise os itens antes de sair.	Dépassement de #. Vérifiez la liste avant de sortir.
+Há produtos sem preço. Preencha os valores para comparar com seu orçamento.	Ajoutez les prix manquants pour vérifier votre budget.
+Restam # do orçamento que você definiu.	Budget restant : #.
+Você já tem # de # na despensa. Confira se precisa de mais.	En stock : # de #. En faut-il plus ?
+Filtro de café	Filtre à café
+Esponja	Éponge
+Feijão	Haricots
+Creme dental	Dentifrice
+Condicionador	Après-shampoing
+Desodorante	Déodorant
+Vai fazer macarrão? Confira se já tem molho de tomate em casa.	Des pâtes ? Vérifiez la sauce tomate.
+Se você coa o café, confira se ainda tem filtro.	Vérifiez vos filtres à café.
+Vai lavar louça? Confira se a esponja ainda está boa.	Vérifiez l’état de votre éponge.
+Para o pão, veja se já tem manteiga ou requeijão.	Vérifiez le beurre et le fromage frais.
+Vai fazer arroz com feijão? Confira o feijão na despensa.	Vérifiez les haricots pour accompagner le riz.
+Confira se ainda tem creme dental.	Vérifiez votre dentifrice.
+Confira o alho e a cebola para temperar o prato.	Vérifiez l’ail et les oignons.
+Escolha bananas em pontos de maturação diferentes para a semana.	Choisissez des bananes à différents stades de maturité.
+Compare o preço por quilo das frutas da estação.	Comparez le prix au kilo des fruits de saison.
+Compare o preço por litro e o rendimento na embalagem.	Comparez le prix au litre et le nombre d’utilisations.
+Veja se há espaço no freezer antes de comprar congelados.	Vérifiez la place au congélateur avant d’acheter.
+Compare o preço por quilo ou litro. A embalagem maior nem sempre sai mais barata.	Comparez le prix au kilo ou au litre. Le grand format n’est pas toujours moins cher.
+Confira o que sobrou da última compra antes de decidir as quantidades.	Vérifiez les restes avant de choisir les quantités.
+Uma lista pensada para facilitar sua vida!\nDesenvolvido por um brasileiro 🇧🇷\n\nCoded by Lucas Nunes :P	Une liste pour vous simplifier la vie !\nCréée par un Brésilien 🇧🇷\n\nCoded by Lucas Nunes :P
+Qual idioma você quer usar?	Quelle langue souhaitez-vous utiliser ?
+@Lista	Touchez Ajouter à la liste pour saisir ou coller. Touchez le nom pour modifier et cochez les achats.
+@Minhas listas	Changez de liste dans le menu du haut. Créez-en une par magasin.
+@Nova lista	Nommez la liste. Vous pouvez fixer un budget et l’utiliser pour le réapprovisionnement.
+@Opções da lista	Les trois points donnent accès au budget, au partage, aux outils et aux réglages.
+@Editar lista e orçamento	Modifiez le nom ou le plafond. Activez les prix et saisissez-les pour voir le total.
+@Adicionar à lista	Saisissez ou collez plusieurs produits, par ex. « 2 L de lait, 5 kg de riz ». Vérifiez avant l’ajout.
+@Colar texto	Copiez un message et collez-le dans Ajouter à la liste ou partagez-le avec CubeList.
+@Novo produto	Saisissez le nom, la quantité et l’unité. Prix et notes sont facultatifs.
+@Editar produto	Quittez le mode courses et touchez le nom pour modifier quantité, prix ou notes.
+@Revisar itens	Touchez un article pour le modifier ou X pour l’enlever. Confirmez l’ajout.
+@Buscar	Cherchez un produit, une marque, une catégorie ou une note. Touchez un résultat pour ouvrir sa liste.
+@Modo supermercado	Touchez une ligne pour la cocher. Filtrez les articles restants. Quittez pour modifier.
+@Finalizar compra	Cochez vos achats et confirmez. Les autres restent. Vous pouvez ajouter les achats au stock.
+@Adicionar à despensa	À la confirmation, les achats entrent en stock. Les quantités compatibles sans date limite s’additionnent.
+@Compras anteriores	Activez l’historique et ouvrez Mes listes. Réutilisez un achat et vérifiez avant l’ajout.
+@Limpar lista	La corbeille efface tous les articles et notes, même masqués. La liste reste.
+@Compartilhar	Partagez une copie sans prix, budget ni stock. Elle ne se met pas à jour automatiquement.
+@Voz	Touchez Parler, dictez, corrigez et vérifiez.
+@Scanner	Scannez ou saisissez le code. Vérifiez le produit et la quantité avant l’ajout.
+@Identificar produto	Cherchez dans le catalogue local et, en ligne, dans Open Food Facts. Saisissez le nom manquant.
+@Receitas	Choisissez une recette locale ou cherchez en ligne. Vérifiez les ingrédients et les mesures dans les notes.
+@Descontar o que já tenho	Les recettes locales déduisent le stock. Vérifiez les recettes en ligne à la main.
+@Despensa	Ajustez avec + et −. Touchez un produit pour la date limite et les seuils.
+@Produto na despensa	Fixez un minimum et une cible. Si vous avez 1 et voulez 3, la suggestion est de 2.
+@Usar para reposição da despensa	Choisissez la liste de réapprovisionnement dans Modifier la liste et le budget.
+@Repor automaticamente ao atingir o mínimo	Au seuil minimum, ajoutez le manque sans doubler les articles en attente.
+@Validade	Choisissez une date et un délai. Activez les notifications pour les alertes hors de l’app.
+@ListAssistant	Touchez la mascotte pour un conseil. X ferme la bulle. Réglez-la dans Réglages. Elle disparaît en mode courses.
+@Dicas automáticas	Recevez des alertes de doublons ou de dépassement. Désactivez pour les conseils sur demande.
+@CubeSmart	Touchez Météo sur la mascotte ou ouvrez Météo et courses dans le menu.
+@Tamanho do mascote	Redimensionnez la mascotte. Elle s’adapte aux petits écrans.
+@Volume da fala	Réglez la voix. Zéro ou sons désactivés la coupent.
+@Clima e compras	Indiquez une ville du Brésil ou demandez la position approximative. Activez les recherches en ligne.
+@Refrigerados por último	Placez les produits frais puis surgelés en fin de liste. Rien n’est supprimé.
+@Consultas online	Autorisez les recettes, la météo et les codes. La dictée Android peut utiliser Internet séparément.
+@Notificações	Activez les alertes de stock et de péremption. Android peut retarder les vérifications.
+@Ajustes	Choisissez le thème et les fonctions. Touchez ⓘ pour l’aide.
+@Checklist	Affichez les cases. Le mode courses permet toujours de cocher.
+@Categorias	Groupez par rayon. Touchez le titre pour replier hors du mode courses.
+@Subcategorias	Divisez les catégories en groupes. Activez d’abord les catégories.
+@Organização	Détectez les quantités et unités. Désactivez pour un article par ligne.
+@Inteligente	Séparez les produits et quantités, par exemple « 2 L de lait, 3 œufs ».
+@Manter grupos	Écrivez un titre suivi de deux-points, puis un article par ligne.
+@Simples	Chaque ligne devient un article sans interpréter les quantités.
+@Preços	Saisissez les prix unitaires. Le total tient compte des quantités. Fixez le budget dans les options.
+@Histórico	Enregistrez les achats terminés. La désactivation conserve les anciens achats.
+@Post-its	Notez les marques ou saveurs en couleur. Les masquer ne les efface pas.
+@Mural	Voyez les notes de la liste. Touchez + pour ajouter ou une note pour modifier.
+@Post-it	Écrivez, choisissez le style et collez pour enregistrer.
+@Cor do post-it	La couleur est automatique. Touchez-en une pour la fixer.
+@Fixação	Choisissez ruban, punaise, trombone ou rien. Seul l’aspect change.
+@Largura	Les notes étroites ont plus de lignes.
+@Altura mínima	La note grandit si le texte est plus long.
+@Fonte	Changez la taille du texte de cette note uniquement.
+@Inclinação	Tournez à gauche ou à droite. Zéro garde la note droite.
+@Animações	Réglez les mouvements, la mascotte, les notes et les confettis.
+@Colagem	Animez les nouvelles notes. Activez d’abord les animations.
+@Física	Avec les animations, les notes suivent le téléphone. Testez sur le tableau.
+@Balanço	Une valeur élevée accentue le balancement.
+@Vibração	Vibre à la sélection si l’appareil le permet.
+@Sons	Activez les effets et la voix. Le son final joue après confirmation.
+@Aparência	Choisissez Papier pour le clair, Sombre pour le gris ou AMOLED pour le noir.
+@Barra inferior	Choisissez six raccourcis maximum. Les flèches les déplacent. X enlève le raccourci, pas la fonction.
+@Mostrar barra	Affichez les raccourcis sur les listes, le stock et le tableau. Sinon, utilisez le menu.
+@Nomes dos botões	Affichez les noms sous les icônes.
+@Estilo da barra	Flottante est ovale, Arrondie a des coins doux et Minimaliste n’a ni bord ni ombre.
+@Restaurar padrão	Rétablissez les raccourcis, l’ordre et le style. Les listes et autres réglages restent inchangés.
+@Sobre	Consultez la version et les crédits.

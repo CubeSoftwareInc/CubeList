@@ -1,0 +1,519 @@
+Idioma	Язык
+Idioma do sistema	Язык системы
+Ajustes	Настройки
+Ajuda	Справка
+Sobre	О приложении
+Aparência	Оформление
+Papel	Бумага
+Escuro	Тёмная
+Barra inferior	Нижняя панель
+Mostrar barra	Показывать панель
+Nomes dos botões	Названия кнопок
+Estilo da barra	Стиль панели
+Ordem dos botões	Порядок кнопок
+Flutuante	Плавающая
+Arredondada	Скруглённая
+Minimalista	Минималистичная
+Restaurar padrão	Сбросить настройки
+Recursos	Функции
+Lista	Список
+Listas	Списки
+Minhas listas	Мои списки
+Nova lista	Новый список
+Supermercado	Супермаркет
+Compras	Покупки
+Modo supermercado	Режим покупок
+Sair do modo supermercado	Выйти из режима покупок
+Opções da lista	Параметры списка
+Editar lista e orçamento	Изменить список и бюджет
+Orçamento	Бюджет
+Orçamento (R$)	Бюджет (R$)
+Preços	Цены
+Adicionar à lista	Добавить в список
+Adicionar	Добавить
+Adicionar produtos	Добавить товары
+Adicionar produto	Добавить товар
+Novo produto	Новый товар
+Novo item	Новый товар
+Editar produto	Изменить товар
+Produto	Товар
+Quantidade	Количество
+Nome	Название
+Editar	Изменить
+Salvar	Сохранить
+Confirmar	Подтвердить
+Cancelar	Отменить
+Concluir	Готово
+Continuar	Продолжить
+Voltar	Назад
+Sair	Выйти
+Fechar	Закрыть
+Pular	Пропустить
+Entendi	Понятно
+Desfazer	Отменить
+Desfeito	Действие отменено
+Todos	Все
+Pendentes	Осталось
+Comprado	Куплено
+Finalizar compra	Завершить покупки
+Finalizar	Завершить
+Compartilhar	Поделиться
+Enviar lista	Отправить список
+Colar	Вставить
+Colar texto	Вставить текст
+Buscar	Поиск
+Pesquisar	Найти
+Buscar na ajuda	Поиск в справке
+Limpar busca	Очистить поиск
+Filtrar esta lista	Фильтровать список
+Produto, marca ou categoria	Товар, бренд или категория
+Revisar	Проверить
+Revisar itens	Проверить товары
+Voltar à revisão	Вернуться к проверке
+Possível repetição	Возможный дубликат
+Histórico	История
+Compras anteriores	Прошлые покупки
+Próxima compra	Следующая покупка
+Limpar lista	Очистить список
+Limpar todos os itens	Удалить все товары
+Excluir todos	Удалить всё
+Excluir produto	Удалить товар
+Excluir lista	Удалить список
+Limpar toda a lista?	Очистить весь список?
+Checklist	Флажки
+Categorias	Категории
+Categoria	Категория
+Subcategorias	Подкатегории
+Subcategoria	Подкатегория
+Organização	Организация
+Inteligente	Умный
+Manter grupos	Сохранить группы
+Simples	Простой
+Voz	Голос
+Scanner	Сканер
+Receitas	Рецепты
+Receita	Рецепт
+Ingredientes	Ингредиенты
+Despensa	Запасы
+Consultas online	Онлайн-поиск
+Notificações	Уведомления
+Post-its e efeitos	Заметки и эффекты
+Post-its	Стикеры
+Post-it	Стикер
+Mural	Доска
+Observação	Примечание
+Nova observação ou marca	Заметка или бренд
+Novo post-it	Новый стикер
+Colar post-it	Прикрепить стикер
+Remover post-it	Удалить стикер
+Remover nota	Удалить заметку
+Cor do post-it	Цвет стикера
+Cor selecionada	Выбранный цвет
+Fixação	Крепление
+Fita	Скотч
+Alfinete	Кнопка
+Clipe	Скрепка
+Nenhum	Нет
+Largura	Ширина
+Altura mínima	Мин. высота
+Fonte	Размер шрифта
+Inclinação	Наклон
+Animações	Анимация
+Colagem	Эффект приклеивания
+Física	Эффекты движения
+Balanço	Раскачивание
+Balançar	Встряхнуть
+Vibração	Вибрация
+Sons	Звуки
+Dicas automáticas	Автоподсказки
+Tamanho do mascote	Размер персонажа
+Volume da fala	Громкость голоса
+Testar voz	Проверить голос
+Listas e compras	Списки и покупки
+Ajustes da lista	Настройки списка
+Aparência e atalhos	Оформление и ярлыки
+Rever boas-vindas	Повторить знакомство
+Mover para cima	Вверх
+Mover para baixo	Вниз
+Estoque baixo	Мало запасов
+Estoque ideal	Желаемый запас
+Produto na despensa	Товар в запасах
+Adicionar à despensa	Добавить в запасы
+Guardar na despensa	Сохранить в запасах
+Remover da despensa	Убрать из запасов
+Na despensa	В запасах
+Na próxima compra	В следующем списке
+Usar para reposição da despensa	Для пополнения запасов
+Repor automaticamente ao atingir o mínimo	Пополнять при достижении минимума
+Quantidade atual	Текущее количество
+Avisar em	Уведомить при
+Local	Место
+Geladeira	Холодильник
+Freezer	Морозилка
+Lavanderia	Прачечная
+Banheiro	Ванная
+Validade	Срок годности
+Definir validade	Указать срок годности
+Remover validade	Убрать срок годности
+Avisar quantos dias antes?	За сколько дней предупредить?
+Vencido	Просрочено
+Vence hoje	Истекает сегодня
+Vence em # dias	Дней до истечения срока: #
+Cadastrar produto	Добавить товар
+O que você tem em casa?	Что есть дома?
+Descontar o que já tenho	Вычесть из запасов
+Escanear	Сканировать
+Escanear novamente	Сканировать снова
+Ler código	Сканировать код
+Digitar código	Ввести код
+Código de barras	Штрихкод
+Identificar produto	Опознать товар
+Lanterna	Фонарик
+Permitir câmera	Разрешить камеру
+Catálogo local	Локальный каталог
+Unidades	Единицы
+Ditar	Диктовать
+Ditar lista	Продиктовать список
+Falar	Говорить
+Continuar ditando	Продолжить диктовку
+Texto reconhecido	Распознанный текст
+Limpar texto	Очистить текст
+Diga os produtos da lista	Назовите товары из списка
+Clima	Погода
+Clima e compras	Погода и покупки
+Cidade no Brasil	Город в Бразилии
+Ver temperatura	Узнать температуру
+Usar localização aproximada	Примерное местоположение
+Refrigerados por último	Охлаждённое в конце
+Deixar refrigerados por último	Охлаждённое в конце
+Consultando clima…	Проверяем погоду…
+Consultas online desativadas.	Онлайн-поиск отключён.
+# itens	Товаров: #
+# de # comprados	Куплено: # из #
+# produtos · # alertas	Товаров: # · Оповещений: #
+# porções	Порций: #
+# itens adicionados	Добавлено: #
+# itens marcados. Os demais ficam na lista.	Отмечено: #. Остальное останется в списке.
+Busca: #	Поиск: #
+Recolher #	Свернуть #
+Finalizar compra · #	Завершить покупки · #
+Total registrado: #	Итого: #
+Revisar # itens	Проверить товары: #
+Revisar · # itens	Проверка · #
+Revisar # ingredientes	Проверить ингредиенты: #
+Nova lista: #. Confira os produtos e as marcações antes de importar.	Новый список: #. Проверьте товары и отметки перед импортом.
+Destino: #. Toque em um item para editar.	Список: #. Нажмите на товар для изменения.
+Remover #	Удалить #
+Tirar #	Убрать #
+Categoria · #	Категория · #
+Preço por # (R$)	Цена за # (R$)
+Os # itens de #, incluindo os post-its, serão removidos. As outras listas e a despensa não serão alteradas.	Будут удалены все товары (число: #) из списка «#» и их заметки. Другие списки и запасы не изменятся.
+Próxima compra: #	Следующий список: #
+Próxima compra · #	Следующая покупка · #
+Validade: #	Срок годности: #
+Diminuir #	Уменьшить #
+Aumentar #	Увеличить #
+Adicionado a #	Добавлено в #
+Informações sobre #	О разделе «#»
+Sua lista está vazia.	Список пуст.
+Nada pendente.	Всё куплено.
+Nenhum item encontrado.	Товары не найдены.
+Nenhuma compra finalizada.	Нет завершённых покупок.
+Reutilizar na lista atual	Повторить в текущем списке
+Confirmar exclusão da lista	Подтвердить удаление
+Digite ou cole aqui	Введите или вставьте текст
+Uma linha por produto, sem categorias.	Один товар на строку, без категорий.
+Cadastrar manualmente	Ввести вручную
+Importar como nova lista	Импортировать как новый список
+Lista limpa	Список очищен
+Lista excluída	Список удалён
+Lista importada	Список импортирован
+Compra finalizada	Покупки завершены
+Ordem atualizada	Порядок изменён
+Item atualizado	Товар обновлён
+Item adicionado	Товар добавлен
+Item excluído	Товар удалён
+Produto removido	Товар убран
+Post-it removido	Стикер удалён
+Estoque atualizado	Запасы обновлены
+Despensa atualizada	Запасы обновлены
+Não foi possível salvar.	Не удалось сохранить.
+Não foi possível abrir os dados. O arquivo foi preservado.	Не удалось открыть данные. Файл сохранён.
+Oi! Eu sou o ListAssistant.	Привет! Я ListAssistant.
+Ajudo com sua lista, economia e clima.	Помогу со списком, экономией и погодой.
+Toque em mim para uma dica. No modo supermercado, eu desapareço.	Нажмите на меня для подсказки. В режиме покупок я скрываюсь.
+Abrir minha lista	Открыть мой список
+Conhecer o CubeList	Знакомство с CubeList
+Continuar sem o assistente	Продолжить без помощника
+Fechar dica	Закрыть подсказку
+ListAssistant. Toque para ver uma dica.	ListAssistant. Нажмите для подсказки.
+ListAssistant. Repetir apresentação	ListAssistant. Повторить вступление
+Reveja o guia em Ajustes → Ajuda.	Инструкция в разделе «Настройки» → «Справка».
+Guia de boas-vindas	Вводное руководство
+Conheça os recursos	Обзор функций
+Nenhum resultado.	Нет результатов.
+Boas-vindas ao CubeList!	Добро пожаловать в CubeList!
+Da receita ao mercado	От рецепта до магазина
+Deixe o app do seu jeito	Настройте приложение
+Toque no ⓘ para ver uma dica.	Нажмите ⓘ для подсказки.
+Digite ou cole: arroz 5 kg, leite 2 L, café.	Введите или вставьте: 5 кг риса, 2 л молока, кофе.
+Escaneie ou digite o código.	Сканируйте или введите код.
+Separe as compras por loja ou ocasião.	Разделите покупки по магазинам или случаям.
+Revise os ingredientes antes de adicionar.	Проверьте ингредиенты перед добавлением.
+Controle o estoque e a validade.	Следите за запасами и сроками.
+Anote a marca ou o sabor.	Запишите марку или вкус.
+Toque no produto para marcar.	Нажмите на товар, чтобы отметить его.
+Os produtos não marcados continuam na sua lista.	Неотмеченные товары останутся в списке.
+Salve as mudanças ao concluir.	Завершите, чтобы сохранить изменения.
+Toque em “Adicionar à lista” para começar!	Нажмите «Добавить в список», чтобы начать!
+Toque no microfone para começar.	Нажмите на микрофон, чтобы начать.
+Trecho salvo.	Фрагмент сохранён.
+Ditado encerrado.	Диктовка завершена.
+Ditado indisponível. Digite o texto.	Диктовка недоступна. Введите текст.
+Alternativas	Варианты
+Trecho atualizado.	Текст обновлён.
+O serviço de voz do aparelho pode usar a internet.	Голосовой сервис может использовать интернет.
+A imagem não é enviada.	Изображение не отправляется.
+Câmera indisponível. Digite o código.	Камера недоступна. Введите код.
+Aponte para o código de barras.	Наведите камеру на штрихкод.
+Digite os números do código.	Введите цифры кода.
+Informe o nome do produto.	Введите название товара.
+Consultando Open Food Facts…	Поиск в Open Food Facts…
+Open Food Facts · confira a embalagem	Open Food Facts · проверьте упаковку
+Informe uma cidade.	Укажите город.
+Cidade ou conexão indisponível.	Город или соединение недоступны.
+Open-Meteo · Localização só a pedido.	Open-Meteo · Геолокация только по запросу.
+O estoque ideal deve ser maior que o mínimo.	Желаемый запас должен превышать минимум.
+Adicione um produto à lista para criar um post-it.	Добавьте товар для создания стикера.
+Ative Sons para ouvir o assistente.	Включите звуки, чтобы слышать помощника.
+Notificações não autorizadas.	Уведомления не разрешены.
+Remova um botão para adicionar outro.	Удалите кнопку, чтобы добавить другую.
+Receita não encontrada.	Рецепт не найден.
+Use Wi-Fi ou pesquise em inglês.	Подключитесь к Wi-Fi или ищите на английском.
+Use Wi-Fi para baixar a tradução.	Загрузите модель перевода по Wi-Fi.
+Verifique a conexão.	Проверьте подключение.
+Traduzindo ingredientes e preparo…	Перевод ингредиентов и шагов…
+Tradução parcial. Confira os trechos no original.	Частичный перевод. Сверьтесь с оригиналом.
+Tradução indisponível.	Перевод недоступен.
+Buscar na internet	Искать в интернете
+Pesquisando…	Поиск…
+Navegador indisponível.	Браузер недоступен.
+Buscar receitas no navegador	Искать рецепты в браузере
+Não disponível offline: #	Недоступно офлайн: #
+Resultados	Результаты
+Ver ingredientes	Ингредиенты
+Buscar receita	Найти рецепт
+Disponíveis offline	Доступно офлайн
+Diminuir porções	Меньше порций
+Aumentar porções	Больше порций
+Tentar traduzir de novo	Повторить перевод
+Mostrar tradução	Показать перевод
+Ver texto original	Показать оригинал
+Ver receita original	Открыть исходный рецепт
+Confira as medidas nas observações.	Проверьте меры в заметках.
+Ocultar preparo	Скрыть приготовление
+Ver dicas e modo de preparo	Советы и приготовление
+Nenhum ingrediente disponível.	Нет доступных ингредиентов.
+Escolher outra receita	Выбрать другой рецепт
+Buscando receitas…	Поиск рецептов…
+Preparando tradução…	Подготовка перевода…
+Traduzindo os títulos…	Перевод названий…
+Medida	Мера
+Dica da receita	Совет к рецепту
+Medida original	Исходная мера
+Dica da receita (original)	Исходный совет
+Quantidade não informada; confira a receita.	Количество не указано. Сверьтесь с рецептом.
+Lasanha de carne moída	Лазанья с фаршем
+Massa de lasanha	Листы лазаньи
+Carne moída	Фарш
+Molho de tomate	Томатный соус
+Muçarela	Моцарелла
+Presunto	Ветчина
+Cebola	Лук
+Alho	Чеснок
+Sal	Соль
+A gosto	По вкусу
+Sorvete de morango	Клубничное мороженое
+Morango	Клубника
+Leite condensado	Сгущённое молоко
+Creme de leite	Сливки
+Chocolate	Шоколад
+Manteiga	Сливочное масло
+Panqueca	Блины
+Leite	Молоко
+Ovos	Яйца
+Farinha de trigo	Пшеничная мука
+Confira se a massa precisa de pré-cozimento.	Проверьте, нужно ли отварить листы.
+Reserve uma parte para gratinar.	Оставьте часть для корочки.
+Prefira morangos maduros. Seque antes de congelar.	Спелые ягоды обсушите перед заморозкой.
+Deixe gelar antes de bater.	Охладите перед взбиванием.
+Use um pouco para untar as mãos.	Смажьте руки маслом.
+un.	шт.
+kg	кг
+g	г
+L	л
+ml	мл
+pct.	уп.
+cx.	кор.
+lata	банка
+pote	баночка
+dente	зубчик
+maço	пучок
+garrafa	бут.
+dz.	дюжина
+Outros	Прочее
+Mercearia	Бакалея
+Hortifruti	Овощи и фрукты
+Frios e laticínios	Нарезки и молочные продукты
+Açougue	Мясо
+Peixaria	Рыба
+Congelados	Заморозка
+Padaria	Выпечка
+Limpeza	Уборка
+Higiene	Гигиена
+Bebidas	Напитки
+Pets	Для питомцев
+Casa	Дом
+Grãos	Крупы
+Massas	Макароны
+Molhos	Соусы
+Básicos	Основные продукты
+Frutas	Фрукты
+Verduras e legumes	Овощи
+Queijos e frios	Сыры и нарезки
+Laticínios	Молочные продукты
+Carnes	Мясо
+Peixes	Рыба
+Sobremesas	Десерты
+Pratos	Блюда
+Pães	Хлеб
+Louças	Посуда
+Roupas	Стирка
+Pessoal	Личный уход
+Não alcoólicas	Безалкогольные
+Outras	Прочие
+Cuidados	Уход
+Utilidades	Товары для дома
+Alimentação	Корм
+Localização aproximada	Примерное местоположение
+Brigadeiro	Бригадейро
+Tudo marcado!	Всё отмечено!
+Você marcou os # itens. Quer finalizar a compra?	Отмечено: #. Завершить покупки?
+Falta só um	Остался один товар
+Ainda falta #.	Осталось купить: #.
+Ver item	Показать товар
+Progresso	Прогресс
+Você já marcou # de #. Faltam #!	Отмечено # из #. Осталось #!
+A lista passou # do limite.	Превышение бюджета: #.
+Ver orçamento	Показать бюджет
+Já tem # na lista. Quer conferir?	В списке уже есть #. Проверить?
+Conferir	Проверить
+Você tem # de # em casa.	Дома есть #, товар: #.
+Ver estoque	Показать запасы
+Frios e congelados	Охлаждённое и замороженное
+Quer deixar os produtos refrigerados para o fim?	Перенести охлаждённые товары в конец?
+Organizar	Упорядочить
+Combina com a lista	К вашей покупке
+Já tem # em casa?	Есть ли дома #?
+Preencha o preço para acompanhar seu limite.	Укажите цену для контроля бюджета.
+Informar preço	Указать цену
+Economia	Экономия
+Agora faz # °C. Confira o clima antes de sair.	Сейчас # °C. Проверьте погоду перед выходом.
+Está fazendo # °C. Deixe os frios e congelados para o fim das compras.	Сейчас # °C. Покупайте охлаждённые и замороженные продукты в конце.
+Deixe os refrigerados e congelados para o fim das compras.	Покупайте охлаждённые и замороженные продукты в конце.
+Há indicação de chuva. Leve um guarda-chuva.	Ожидается дождь. Возьмите зонт.
+# °C agora.	Сейчас # °C.
+Tudo marcado! Use Finalizar compra para guardar o que você comprou.	Всё отмечено! Завершите покупки, чтобы сохранить их.
+Sua lista passou do limite em #. Revise os itens antes de sair.	Превышение бюджета: #. Проверьте список перед выходом.
+Há produtos sem preço. Preencha os valores para comparar com seu orçamento.	Укажите недостающие цены для проверки бюджета.
+Restam # do orçamento que você definiu.	Остаток бюджета: #.
+Você já tem # de # na despensa. Confira se precisa de mais.	В запасе #, товар: #. Нужно ещё?
+Filtro de café	Фильтр для кофе
+Esponja	Губка
+Feijão	Фасоль
+Creme dental	Зубная паста
+Condicionador	Кондиционер для волос
+Desodorante	Дезодорант
+Vai fazer macarrão? Confira se já tem molho de tomate em casa.	Готовите пасту? Проверьте томатный соус.
+Se você coa o café, confira se ainda tem filtro.	Проверьте фильтры для кофе.
+Vai lavar louça? Confira se a esponja ainda está boa.	Проверьте губку для посуды.
+Para o pão, veja se já tem manteiga ou requeijão.	Проверьте масло и сливочный сыр.
+Vai fazer arroz com feijão? Confira o feijão na despensa.	Проверьте, есть ли фасоль к рису.
+Confira se ainda tem creme dental.	Проверьте зубную пасту.
+Confira o alho e a cebola para temperar o prato.	Проверьте чеснок и лук.
+Escolha bananas em pontos de maturação diferentes para a semana.	Выбирайте бананы разной спелости.
+Compare o preço por quilo das frutas da estação.	Сравните цену сезонных фруктов за кг.
+Compare o preço por litro e o rendimento na embalagem.	Сравните цену за литр и расход.
+Veja se há espaço no freezer antes de comprar congelados.	Проверьте место в морозилке до покупки.
+Compare o preço por quilo ou litro. A embalagem maior nem sempre sai mais barata.	Сравните цену за кг или литр. Большая упаковка не всегда выгоднее.
+Confira o que sobrou da última compra antes de decidir as quantidades.	Проверьте остатки перед выбором количества.
+Uma lista pensada para facilitar sua vida!\nDesenvolvido por um brasileiro 🇧🇷\n\nCoded by Lucas Nunes :P	Список, который упрощает жизнь!\nСоздан в Бразилии 🇧🇷\n\nCoded by Lucas Nunes :P
+Qual idioma você quer usar?	Какой язык вы хотите использовать?
+@Lista	Нажмите «Добавить в список», чтобы ввести или вставить текст. Нажмите на название для правки, отметьте покупки.
+@Minhas listas	Меняйте списки в верхнем меню. Создайте список для каждого магазина.
+@Nova lista	Назовите список. При желании задайте бюджет и выберите его для пополнения запасов.
+@Opções da lista	В меню из трёх точек доступны бюджет, отправка, функции и настройки.
+@Editar lista e orçamento	Измените название или лимит. Включите цены и укажите их для расчёта суммы.
+@Adicionar à lista	Введите или вставьте несколько товаров: «2 л молока, 5 кг риса». Проверьте перед добавлением.
+@Colar texto	Вставьте скопированное сообщение в форме добавления или отправьте его в CubeList.
+@Novo produto	Укажите название, количество и единицу. Цена и заметки необязательны.
+@Editar produto	Выйдите из режима покупок. Нажмите на название, чтобы изменить количество, цену или заметки.
+@Revisar itens	Нажмите на товар для правки или X для удаления. Подтвердите добавление.
+@Buscar	Ищите по товару, бренду, категории или заметке. Нажмите на результат, чтобы открыть список.
+@Modo supermercado	Нажмите на строку для отметки. Покажите оставшиеся товары. Выйдите для правки.
+@Finalizar compra	Отметьте покупки и подтвердите. Остальные останутся в списке. Покупки можно добавить в запасы.
+@Adicionar à despensa	После подтверждения покупки попадут в запасы. Совместимые количества без срока годности суммируются.
+@Compras anteriores	Включите историю и откройте «Мои списки». Проверьте товары перед повторным добавлением.
+@Limpar lista	Корзина удаляет все товары и заметки, даже скрытые. Список сохраняется.
+@Compartilhar	Отправьте текст без цен, бюджета и запасов. Копия не обновляется автоматически.
+@Voz	Нажмите «Говорить», продиктуйте товары, исправьте текст и проверьте.
+@Scanner	Сканируйте или введите код. Проверьте товар и количество перед добавлением.
+@Identificar produto	Поиск идёт по каталогу и, если разрешён интернет, в Open Food Facts. Введите название вручную, если его нет.
+@Receitas	Выберите рецепт или найдите его в сети. Проверьте ингредиенты и меры в заметках.
+@Descontar o que já tenho	Для местных рецептов запас вычитается. Рецепты из сети проверяйте вручную.
+@Despensa	Меняйте запас кнопками + и −. Нажмите на товар для настройки срока и порогов.
+@Produto na despensa	Задайте минимум и цель. Если есть 1, а нужно 3, приложение предложит 2.
+@Usar para reposição da despensa	Выберите список пополнения в разделе редактирования списка и бюджета.
+@Repor automaticamente ao atingir o mínimo	При достижении минимума добавьте недостающее до цели без дубликатов.
+@Validade	Выберите дату и срок предупреждения. Для оповещений вне приложения включите уведомления.
+@ListAssistant	Нажмите на талисман для подсказки. X закрывает окно. Настройте его в настройках. При покупках он скрыт.
+@Dicas automáticas	Получайте предупреждения о повторах и перерасходе. Отключите для подсказок по запросу.
+@CubeSmart	Нажмите «Погода» у талисмана или откройте «Погода и покупки» в меню.
+@Tamanho do mascote	Измените размер талисмана. Он адаптируется к маленьким экранам.
+@Volume da fala	Настройте громкость талисмана. Ноль или отключение звуков заглушает его.
+@Clima e compras	Укажите город в Бразилии или запросите примерное местоположение. Разрешите онлайн-запросы.
+@Refrigerados por último	Перенесите охлаждённые, затем замороженные товары в конец. Ничего не удаляется.
+@Consultas online	Разрешите поиск рецептов, погоды и кодов. Диктовка Android может использовать сеть отдельно.
+@Notificações	Включите оповещения о запасах и сроках. Android может задерживать проверку.
+@Ajustes	Выберите тему и функции. Нажмите ⓘ для справки.
+@Checklist	Показывайте флажки. В режиме покупок отметки доступны всегда.
+@Categorias	Группируйте по разделам. Нажмите на заголовок, чтобы свернуть вне режима покупок.
+@Subcategorias	Разделите категории на группы. Сначала включите категории.
+@Organização	Распознавайте количества и единицы. Отключите для одного товара на строку.
+@Inteligente	Разделите товары и количества: «2 л молока, 3 яйца».
+@Manter grupos	Напишите заголовок с двоеточием, затем по товару на строку.
+@Simples	Каждая строка — товар без разбора количества.
+@Preços	Укажите цены за единицу. Сумма учитывает количество. Бюджет задаётся в меню списка.
+@Histórico	Сохраняйте покупки. При отключении прежние записи остаются.
+@Post-its	Записывайте бренды или вкусы на цветных заметках. Скрытие не удаляет их.
+@Mural	Заметки списка: нажмите + для добавления или саму заметку для правки.
+@Post-it	Напишите, выберите стиль и приклейте для сохранения.
+@Cor do post-it	Цвет выбирается автоматически. Нажмите на цвет, чтобы закрепить его.
+@Fixação	Выберите ленту, кнопку, скрепку или ничего. Меняется только вид.
+@Largura	В узкой заметке больше строк.
+@Altura mínima	Заметка растёт по высоте при длинном тексте.
+@Fonte	Измените размер текста только в этой заметке.
+@Inclinação	Поверните влево или вправо. Ноль — без наклона.
+@Animações	Настройте движение, талисман, заметки и конфетти.
+@Colagem	Включите анимацию для появления новых заметок.
+@Física	При включённой анимации заметки реагируют на движение телефона. Проверьте на доске.
+@Balanço	Чем выше значение, тем сильнее качание.
+@Vibração	Вибрация при отметке или снятии отметки, если поддерживается.
+@Sons	Включите эффекты и голос талисмана. Звук завершения играет после подтверждения.
+@Aparência	Выберите светлую, тёмную или чёрную тему AMOLED.
+@Barra inferior	До шести ярлыков. Стрелки меняют порядок. X удаляет ярлык, не функцию.
+@Mostrar barra	Покажите ярлыки в списках, запасах и на доске. Если скрыты, используйте меню.
+@Nomes dos botões	Показывайте названия под значками.
+@Estilo da barra	Плавающая — овальная, скруглённая — с мягкими углами, простая — без рамки и тени.
+@Restaurar padrão	Сбросьте ярлыки, порядок и стиль. Списки и другие настройки не изменятся.
+@Sobre	Посмотрите версию и сведения о разработчике.

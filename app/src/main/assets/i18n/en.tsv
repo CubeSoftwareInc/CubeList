@@ -1,0 +1,519 @@
+Idioma	Language
+Idioma do sistema	System language
+Ajustes	Settings
+Ajuda	Help
+Sobre	About
+Aparência	Appearance
+Papel	Paper
+Escuro	Dark
+Barra inferior	Bottom bar
+Mostrar barra	Show bar
+Nomes dos botões	Button labels
+Estilo da barra	Bar style
+Ordem dos botões	Button order
+Flutuante	Floating
+Arredondada	Rounded
+Minimalista	Minimal
+Restaurar padrão	Reset to defaults
+Recursos	Features
+Lista	List
+Listas	Lists
+Minhas listas	My lists
+Nova lista	New list
+Supermercado	Supermarket
+Compras	Shopping
+Modo supermercado	Shopping mode
+Sair do modo supermercado	Exit shopping mode
+Opções da lista	List options
+Editar lista e orçamento	Edit list and budget
+Orçamento	Budget
+Orçamento (R$)	Budget (R$)
+Preços	Prices
+Adicionar à lista	Add to list
+Adicionar	Add
+Adicionar produtos	Add products
+Adicionar produto	Add a product
+Novo produto	New product
+Novo item	New item
+Editar produto	Edit product
+Produto	Product
+Quantidade	Quantity
+Nome	Name
+Editar	Edit
+Salvar	Save
+Confirmar	Confirm
+Cancelar	Cancel
+Concluir	Finish
+Continuar	Continue
+Voltar	Back
+Sair	Exit
+Fechar	Close
+Pular	Skip
+Entendi	Got it
+Desfazer	Undo
+Desfeito	Undone
+Todos	All
+Pendentes	Remaining
+Comprado	Bought
+Finalizar compra	Finish shopping
+Finalizar	Finish
+Compartilhar	Share
+Enviar lista	Send list
+Colar	Paste
+Colar texto	Paste text
+Buscar	Search
+Pesquisar	Search
+Buscar na ajuda	Search help
+Limpar busca	Clear search
+Filtrar esta lista	Filter this list
+Produto, marca ou categoria	Product, brand or category
+Revisar	Review
+Revisar itens	Review items
+Voltar à revisão	Back to review
+Possível repetição	Possible duplicate
+Histórico	History
+Compras anteriores	Past purchases
+Próxima compra	Next purchase
+Limpar lista	Clear list
+Limpar todos os itens	Clear all items
+Excluir todos	Delete all
+Excluir produto	Delete product
+Excluir lista	Delete list
+Limpar toda a lista?	Clear the entire list?
+Checklist	Checklist
+Categorias	Categories
+Categoria	Category
+Subcategorias	Subcategories
+Subcategoria	Subcategory
+Organização	Organization
+Inteligente	Smart
+Manter grupos	Keep groups
+Simples	Simple
+Voz	Voice
+Scanner	Scanner
+Receitas	Recipes
+Receita	Recipe
+Ingredientes	Ingredients
+Despensa	Pantry
+Consultas online	Online lookups
+Notificações	Notifications
+Post-its e efeitos	Notes and effects
+Post-its	Sticky notes
+Post-it	Sticky note
+Mural	Board
+Observação	Note
+Nova observação ou marca	New note or brand
+Novo post-it	New note
+Colar post-it	Stick note
+Remover post-it	Remove note
+Remover nota	Remove note
+Cor do post-it	Note color
+Cor selecionada	Selected color
+Fixação	Attachment
+Fita	Tape
+Alfinete	Pin
+Clipe	Paper clip
+Nenhum	None
+Largura	Width
+Altura mínima	Minimum height
+Fonte	Font size
+Inclinação	Tilt
+Animações	Animations
+Colagem	Sticking effect
+Física	Motion effects
+Balanço	Swing
+Balançar	Shake
+Vibração	Vibration
+Sons	Sounds
+Dicas automáticas	Automatic tips
+Tamanho do mascote	Mascot size
+Volume da fala	Voice volume
+Testar voz	Test voice
+Listas e compras	Lists and shopping
+Ajustes da lista	List settings
+Aparência e atalhos	Appearance and shortcuts
+Rever boas-vindas	Replay introduction
+Mover para cima	Move up
+Mover para baixo	Move down
+Estoque baixo	Low stock
+Estoque ideal	Target stock
+Produto na despensa	Pantry item
+Adicionar à despensa	Add to pantry
+Guardar na despensa	Save to pantry
+Remover da despensa	Remove from pantry
+Na despensa	In the pantry
+Na próxima compra	On the next list
+Usar para reposição da despensa	Use for restocking
+Repor automaticamente ao atingir o mínimo	Restock automatically at minimum
+Quantidade atual	Current quantity
+Avisar em	Alert at
+Local	Location
+Geladeira	Fridge
+Freezer	Freezer
+Lavanderia	Laundry room
+Banheiro	Bathroom
+Validade	Expiry date
+Definir validade	Set expiry date
+Remover validade	Remove expiry date
+Avisar quantos dias antes?	Days of advance notice
+Vencido	Expired
+Vence hoje	Expires today
+Vence em # dias	Days to expiry: #
+Cadastrar produto	Register product
+O que você tem em casa?	What’s at home?
+Descontar o que já tenho	Subtract pantry stock
+Escanear	Scan
+Escanear novamente	Scan again
+Ler código	Scan barcode
+Digitar código	Enter code
+Código de barras	Barcode
+Identificar produto	Identify product
+Lanterna	Flashlight
+Permitir câmera	Allow camera
+Catálogo local	Local catalog
+Unidades	Units
+Ditar	Dictate
+Ditar lista	Dictate list
+Falar	Speak
+Continuar ditando	Keep dictating
+Texto reconhecido	Recognized text
+Limpar texto	Clear text
+Diga os produtos da lista	Say the products on your list
+Clima	Weather
+Clima e compras	Weather and shopping
+Cidade no Brasil	City in Brazil
+Ver temperatura	Check temperature
+Usar localização aproximada	Use approximate location
+Refrigerados por último	Chilled items last
+Deixar refrigerados por último	Chilled items last
+Consultando clima…	Checking weather…
+Consultas online desativadas.	Online lookups are off.
+# itens	Items: #
+# de # comprados	Bought: # of #
+# produtos · # alertas	Products: # · Alerts: #
+# porções	Servings: #
+# itens adicionados	Added: #
+# itens marcados. Os demais ficam na lista.	Checked: #. The rest stay on the list.
+Busca: #	Search: #
+Recolher #	Collapse #
+Finalizar compra · #	Finish shopping · #
+Total registrado: #	Recorded total: #
+Revisar # itens	Review items: #
+Revisar · # itens	Review · #
+Revisar # ingredientes	Review ingredients: #
+Nova lista: #. Confira os produtos e as marcações antes de importar.	New list: #. Check items and ticks before importing.
+Destino: #. Toque em um item para editar.	List: #. Tap an item to edit it.
+Remover #	Remove #
+Tirar #	Remove #
+Categoria · #	Category · #
+Preço por # (R$)	Price per # (R$)
+Os # itens de #, incluindo os post-its, serão removidos. As outras listas e a despensa não serão alteradas.	All # items in # and their notes will be removed. Other lists and pantry stock will not change.
+Próxima compra: #	Next list: #
+Próxima compra · #	Next purchase · #
+Validade: #	Expires: #
+Diminuir #	Decrease #
+Aumentar #	Increase #
+Adicionado a #	Added to #
+Informações sobre #	About #
+Sua lista está vazia.	Your list is empty.
+Nada pendente.	Nothing left to buy.
+Nenhum item encontrado.	No items found.
+Nenhuma compra finalizada.	No completed purchases.
+Reutilizar na lista atual	Reuse in current list
+Confirmar exclusão da lista	Confirm list deletion
+Digite ou cole aqui	Type or paste here
+Uma linha por produto, sem categorias.	One product per line, no categories.
+Cadastrar manualmente	Enter manually
+Importar como nova lista	Import as new list
+Lista limpa	List cleared
+Lista excluída	List deleted
+Lista importada	List imported
+Compra finalizada	Shopping completed
+Ordem atualizada	Order updated
+Item atualizado	Item updated
+Item adicionado	Item added
+Item excluído	Item deleted
+Produto removido	Product removed
+Post-it removido	Note removed
+Estoque atualizado	Stock updated
+Despensa atualizada	Pantry updated
+Não foi possível salvar.	Could not save.
+Não foi possível abrir os dados. O arquivo foi preservado.	Could not open data. The file was kept.
+Oi! Eu sou o ListAssistant.	Hi! I’m ListAssistant.
+Ajudo com sua lista, economia e clima.	I help you shop, save and check the weather.
+Toque em mim para uma dica. No modo supermercado, eu desapareço.	Tap me for a tip. I hide in shopping mode.
+Abrir minha lista	Open my list
+Conhecer o CubeList	Explore CubeList
+Continuar sem o assistente	Continue without assistant
+Fechar dica	Close tip
+ListAssistant. Toque para ver uma dica.	ListAssistant. Tap for a tip.
+ListAssistant. Repetir apresentação	ListAssistant. Replay introduction
+Reveja o guia em Ajustes → Ajuda.	Find the guide in Settings → Help.
+Guia de boas-vindas	Welcome guide
+Conheça os recursos	Explore features
+Nenhum resultado.	No results.
+Boas-vindas ao CubeList!	Welcome to CubeList!
+Da receita ao mercado	From recipe to store
+Deixe o app do seu jeito	Make it your own
+Toque no ⓘ para ver uma dica.	Tap ⓘ for a tip.
+Digite ou cole: arroz 5 kg, leite 2 L, café.	Type or paste: 5 kg rice, 2 L milk, coffee.
+Escaneie ou digite o código.	Scan or enter the code.
+Separe as compras por loja ou ocasião.	Group lists by store or occasion.
+Revise os ingredientes antes de adicionar.	Check ingredients before adding.
+Controle o estoque e a validade.	Track stock and expiry dates.
+Anote a marca ou o sabor.	Note the brand or flavor.
+Toque no produto para marcar.	Tap a product to check it off.
+Os produtos não marcados continuam na sua lista.	Unchecked items stay on your list.
+Salve as mudanças ao concluir.	Finish to save changes.
+Toque em “Adicionar à lista” para começar!	Tap “Add to list” to get started!
+Toque no microfone para começar.	Tap the microphone to start.
+Trecho salvo.	Dictation saved.
+Ditado encerrado.	Dictation ended.
+Ditado indisponível. Digite o texto.	Dictation unavailable. Type instead.
+Alternativas	Alternatives
+Trecho atualizado.	Text updated.
+O serviço de voz do aparelho pode usar a internet.	The voice service may use the internet.
+A imagem não é enviada.	The image is not sent.
+Câmera indisponível. Digite o código.	Camera unavailable. Enter the code.
+Aponte para o código de barras.	Point at the barcode.
+Digite os números do código.	Enter the code digits.
+Informe o nome do produto.	Enter the product name.
+Consultando Open Food Facts…	Checking Open Food Facts…
+Open Food Facts · confira a embalagem	Open Food Facts · check the label
+Informe uma cidade.	Enter a city.
+Cidade ou conexão indisponível.	City or connection unavailable.
+Open-Meteo · Localização só a pedido.	Open-Meteo · Location only on request.
+O estoque ideal deve ser maior que o mínimo.	Target stock must exceed the minimum.
+Adicione um produto à lista para criar um post-it.	Add a product to create a note.
+Ative Sons para ouvir o assistente.	Turn on Sounds to hear the assistant.
+Notificações não autorizadas.	Notifications not allowed.
+Remova um botão para adicionar outro.	Remove a button to add another.
+Receita não encontrada.	Recipe not found.
+Use Wi-Fi ou pesquise em inglês.	Use Wi-Fi or search in English.
+Use Wi-Fi para baixar a tradução.	Use Wi-Fi to download the language model.
+Verifique a conexão.	Check your connection.
+Traduzindo ingredientes e preparo…	Translating ingredients and steps…
+Tradução parcial. Confira os trechos no original.	Partial translation. Check the original.
+Tradução indisponível.	Translation unavailable.
+Buscar na internet	Search online
+Pesquisando…	Searching…
+Navegador indisponível.	Browser unavailable.
+Buscar receitas no navegador	Search recipes in browser
+Não disponível offline: #	Unavailable offline: #
+Resultados	Results
+Ver ingredientes	View ingredients
+Buscar receita	Find recipe
+Disponíveis offline	Available offline
+Diminuir porções	Fewer servings
+Aumentar porções	More servings
+Tentar traduzir de novo	Retry translation
+Mostrar tradução	Show translation
+Ver texto original	View original text
+Ver receita original	Open original recipe
+Confira as medidas nas observações.	Check measurements in the notes.
+Ocultar preparo	Hide instructions
+Ver dicas e modo de preparo	View tips and instructions
+Nenhum ingrediente disponível.	No ingredients available.
+Escolher outra receita	Choose another recipe
+Buscando receitas…	Looking for recipes…
+Preparando tradução…	Preparing translation…
+Traduzindo os títulos…	Translating titles…
+Medida	Amount
+Dica da receita	Recipe tip
+Medida original	Original amount
+Dica da receita (original)	Original recipe tip
+Quantidade não informada; confira a receita.	Amount missing. Check the recipe.
+Lasanha de carne moída	Beef lasagna
+Massa de lasanha	Lasagna sheets
+Carne moída	Ground beef
+Molho de tomate	Tomato sauce
+Muçarela	Mozzarella
+Presunto	Ham
+Cebola	Onion
+Alho	Garlic
+Sal	Salt
+A gosto	To taste
+Sorvete de morango	Strawberry ice cream
+Morango	Strawberry
+Leite condensado	Condensed milk
+Creme de leite	Cream
+Chocolate	Chocolate
+Manteiga	Butter
+Panqueca	Pancake
+Leite	Milk
+Ovos	Eggs
+Farinha de trigo	Wheat flour
+Confira se a massa precisa de pré-cozimento.	Check if the pasta needs pre-cooking.
+Reserve uma parte para gratinar.	Save some for the topping.
+Prefira morangos maduros. Seque antes de congelar.	Choose ripe berries and dry before freezing.
+Deixe gelar antes de bater.	Chill before whipping.
+Use um pouco para untar as mãos.	Grease your hands with a little butter.
+un.	pc
+kg	kg
+g	g
+L	L
+ml	ml
+pct.	pack
+cx.	box
+lata	can
+pote	jar
+dente	clove
+maço	bunch
+garrafa	bottle
+dz.	dozen
+Outros	Other
+Mercearia	Groceries
+Hortifruti	Produce
+Frios e laticínios	Deli and dairy
+Açougue	Meat
+Peixaria	Seafood
+Congelados	Frozen food
+Padaria	Bakery
+Limpeza	Cleaning
+Higiene	Hygiene
+Bebidas	Drinks
+Pets	Pets
+Casa	Home
+Grãos	Grains
+Massas	Pasta
+Molhos	Sauces
+Básicos	Staples
+Frutas	Fruit
+Verduras e legumes	Vegetables
+Queijos e frios	Cheese and cold cuts
+Laticínios	Dairy
+Carnes	Meat
+Peixes	Fish
+Sobremesas	Desserts
+Pratos	Meals
+Pães	Bread
+Louças	Dishes
+Roupas	Laundry
+Pessoal	Personal care
+Não alcoólicas	Non-alcoholic
+Outras	Other
+Cuidados	Care
+Utilidades	Housewares
+Alimentação	Pet food
+Localização aproximada	Approximate location
+Brigadeiro	Brigadeiro
+Tudo marcado!	All checked!
+Você marcou os # itens. Quer finalizar a compra?	Checked: #. Finish shopping?
+Falta só um	One left
+Ainda falta #.	Still need #.
+Ver item	View item
+Progresso	Progress
+Você já marcou # de #. Faltam #!	Checked # of #. Left: #!
+A lista passou # do limite.	Over budget by #.
+Ver orçamento	View budget
+Já tem # na lista. Quer conferir?	# is already on the list. Check it?
+Conferir	Check
+Você tem # de # em casa.	At home: # of #.
+Ver estoque	View stock
+Frios e congelados	Chilled and frozen
+Quer deixar os produtos refrigerados para o fim?	Put chilled items last?
+Organizar	Sort
+Combina com a lista	Goes with your list
+Já tem # em casa?	Do you have # at home?
+Preencha o preço para acompanhar seu limite.	Enter the price to track your budget.
+Informar preço	Enter price
+Economia	Savings
+Agora faz # °C. Confira o clima antes de sair.	It’s # °C. Check the weather before leaving.
+Está fazendo # °C. Deixe os frios e congelados para o fim das compras.	It’s # °C. Buy chilled and frozen items last.
+Deixe os refrigerados e congelados para o fim das compras.	Buy chilled and frozen items last.
+Há indicação de chuva. Leve um guarda-chuva.	Rain is forecast. Take an umbrella.
+# °C agora.	Now: # °C.
+Tudo marcado! Use Finalizar compra para guardar o que você comprou.	All checked! Finish shopping to save your purchase.
+Sua lista passou do limite em #. Revise os itens antes de sair.	Over budget by #. Check your list before leaving.
+Há produtos sem preço. Preencha os valores para comparar com seu orçamento.	Add missing prices to check your budget.
+Restam # do orçamento que você definiu.	Budget left: #.
+Você já tem # de # na despensa. Confira se precisa de mais.	In stock: # of #. Do you need more?
+Filtro de café	Coffee filter
+Esponja	Sponge
+Feijão	Beans
+Creme dental	Toothpaste
+Condicionador	Conditioner
+Desodorante	Deodorant
+Vai fazer macarrão? Confira se já tem molho de tomate em casa.	Making pasta? Check for tomato sauce.
+Se você coa o café, confira se ainda tem filtro.	Check your coffee filters.
+Vai lavar louça? Confira se a esponja ainda está boa.	Check your dish sponge.
+Para o pão, veja se já tem manteiga ou requeijão.	Check for butter or cream cheese.
+Vai fazer arroz com feijão? Confira o feijão na despensa.	Check for beans to go with the rice.
+Confira se ainda tem creme dental.	Check your toothpaste.
+Confira o alho e a cebola para temperar o prato.	Check for garlic and onions.
+Escolha bananas em pontos de maturação diferentes para a semana.	Buy bananas at different stages of ripeness.
+Compare o preço por quilo das frutas da estação.	Compare seasonal fruit prices per kilo.
+Compare o preço por litro e o rendimento na embalagem.	Compare price per liter and number of uses.
+Veja se há espaço no freezer antes de comprar congelados.	Check freezer space before buying frozen food.
+Compare o preço por quilo ou litro. A embalagem maior nem sempre sai mais barata.	Compare prices per kilo or liter. Bigger isn’t always cheaper.
+Confira o que sobrou da última compra antes de decidir as quantidades.	Check what’s left before deciding how much to buy.
+Uma lista pensada para facilitar sua vida!\nDesenvolvido por um brasileiro 🇧🇷\n\nCoded by Lucas Nunes :P	A list to make life easier!\nMade in Brazil 🇧🇷\n\nCoded by Lucas Nunes :P
+Qual idioma você quer usar?	Which language would you like to use?
+@Lista	Tap Add to list to type or paste. Tap a name to edit and the box to mark a purchase.
+@Minhas listas	Open the top menu to switch lists. Create a list for each store.
+@Nova lista	Name the list. Optionally set a budget and use it to restock.
+@Opções da lista	Use the three dots for budget, sharing, tools and settings.
+@Editar lista e orçamento	Change the name or spending limit. Enable prices and enter each price to see the total.
+@Adicionar à lista	Type or paste several items, e.g. “2 L milk, 5 kg rice, coffee”. Review before adding.
+@Colar texto	Copy a message and paste it in Add to list, or share it with CubeList.
+@Novo produto	Enter name, quantity and unit. Price and notes are optional.
+@Editar produto	Tap a name to edit quantity, price or notes. Exit shopping mode first.
+@Revisar itens	Tap an item to edit or X to remove it. Confirm to add.
+@Buscar	Search by product, brand, category or note. Tap a result to open its list.
+@Modo supermercado	Tap a row to check it. Filter by pending items. Exit to edit.
+@Finalizar compra	Check purchases and confirm. Unchecked items stay. You can move purchases to the pantry.
+@Adicionar à despensa	On confirmation, checked items go into stock. Matching amounts merge if no expiry is set.
+@Compras anteriores	Open My lists with history enabled. Reuse a purchase and review before adding.
+@Limpar lista	The bin clears all items and notes, including hidden ones. The list remains.
+@Compartilhar	Share a text copy without prices, budget or stock. It won’t update automatically.
+@Voz	Tap Speak, dictate items, edit the text and review.
+@Scanner	Scan or type the barcode. Check item and quantity before adding.
+@Identificar produto	Search the local catalog and, if online lookups are on, Open Food Facts. Enter missing names.
+@Receitas	Choose a local recipe or search online. Review ingredients and check measurements in notes.
+@Descontar o que já tenho	Local recipes subtract available stock. Check online recipes manually.
+@Despensa	Use + and − to adjust stock. Tap a product for expiry and stock limits.
+@Produto na despensa	Set a minimum and target. If you have 1 and want 3, the app suggests 2.
+@Usar para reposição da despensa	Choose the restock list under Edit list and budget.
+@Repor automaticamente ao atingir o mínimo	At or below minimum, add enough to reach the target without duplicating pending items.
+@Validade	Pick a date and advance notice. Enable notifications for alerts outside the app.
+@ListAssistant	Tap the mascot for tips. X closes the bubble. Adjust or disable it in Settings. It hides during shopping.
+@Dicas automáticas	Get alerts for duplicates or overspending. Turn off for tips only on tap.
+@CubeSmart	Tap Weather on the mascot or open Weather and shopping in the list menu.
+@Tamanho do mascote	Resize the mascot. It adapts to small screens.
+@Volume da fala	Set the mascot’s volume. Zero or muted sounds silence it.
+@Clima e compras	Enter a Brazilian city or request approximate location. Enable online lookups.
+@Refrigerados por último	Move chilled items to the end, then frozen items. Nothing is deleted.
+@Consultas online	Allow recipes, weather and barcode searches. Android dictation may use the internet separately.
+@Notificações	Enable pantry alerts for low stock and expiry. Android may delay checks.
+@Ajustes	Choose a theme and features. Tap ⓘ for help.
+@Checklist	Show checkboxes. Shopping mode always supports checking items.
+@Categorias	Group items by section. Tap a heading to collapse it outside shopping mode.
+@Subcategorias	Split categories into smaller groups. Enable categories first.
+@Organização	Detect quantities and units. Turn off for one item per line.
+@Inteligente	Separate products and detect amounts, e.g. “2 L milk, 3 eggs”.
+@Manter grupos	Write a heading ending in a colon, then one item per line.
+@Simples	Each line becomes an item without interpreting quantities.
+@Preços	Enter unit prices. Totals include quantities. Set the budget in list options.
+@Histórico	Save completed purchases. Turning off stops new records but keeps old ones.
+@Post-its	Save brands or flavors as colored notes. Hiding notes does not delete them.
+@Mural	See the current list’s notes. Tap + to add or tap a note to edit.
+@Post-it	Write a note, choose its style and paste to save.
+@Cor do post-it	Colors are automatic. Tap one to keep it for this note.
+@Fixação	Choose tape, pin, clip or none. Only the appearance changes.
+@Largura	Narrow notes wrap text onto more lines.
+@Altura mínima	Notes grow taller when text needs more space.
+@Fonte	Change the text size of this note only.
+@Inclinação	Rotate left or right. Zero keeps the note straight.
+@Animações	Control motion, the mascot, note effects and confetti.
+@Colagem	Animate new notes. Enable animations first.
+@Física	With animations on, notes react to phone movement. Test on the board.
+@Balanço	Higher values make notes swing more.
+@Vibração	Vibrate when checking or unchecking an item if supported.
+@Sons	Enable effects and mascot sounds. Completion plays after confirmation.
+@Aparência	Choose Paper for light, Dark for graphite or AMOLED for black.
+@Barra inferior	Choose up to six shortcuts. Arrows reorder. X removes a shortcut, not its feature.
+@Mostrar barra	Show shortcuts on lists, pantry and board. Use the menu if hidden.
+@Nomes dos botões	Show shortcut names below their icons.
+@Estilo da barra	Floating is oval, Rounded has soft corners, Minimal removes borders and shadows.
+@Restaurar padrão	Reset shortcuts, order and style. Other settings and lists stay unchanged.
+@Sobre	See the installed version and developer credits.

@@ -1,0 +1,519 @@
+Idioma	语言
+Idioma do sistema	系统语言
+Ajustes	设置
+Ajuda	帮助
+Sobre	关于
+Aparência	外观
+Papel	纸张
+Escuro	深色
+Barra inferior	底部栏
+Mostrar barra	显示底部栏
+Nomes dos botões	按钮名称
+Estilo da barra	栏样式
+Ordem dos botões	按钮顺序
+Flutuante	悬浮
+Arredondada	圆角
+Minimalista	简约
+Restaurar padrão	恢复默认
+Recursos	功能
+Lista	清单
+Listas	清单
+Minhas listas	我的清单
+Nova lista	新建清单
+Supermercado	超市
+Compras	购物
+Modo supermercado	购物模式
+Sair do modo supermercado	退出购物模式
+Opções da lista	清单选项
+Editar lista e orçamento	编辑清单和预算
+Orçamento	预算
+Orçamento (R$)	预算 (R$)
+Preços	价格
+Adicionar à lista	添加到清单
+Adicionar	添加
+Adicionar produtos	添加商品
+Adicionar produto	添加商品
+Novo produto	新商品
+Novo item	新项目
+Editar produto	编辑商品
+Produto	商品
+Quantidade	数量
+Nome	名称
+Editar	编辑
+Salvar	保存
+Confirmar	确认
+Cancelar	取消
+Concluir	完成
+Continuar	继续
+Voltar	返回
+Sair	退出
+Fechar	关闭
+Pular	跳过
+Entendi	知道了
+Desfazer	撤销
+Desfeito	已撤销
+Todos	全部
+Pendentes	待购买
+Comprado	已购买
+Finalizar compra	完成购物
+Finalizar	完成
+Compartilhar	分享
+Enviar lista	发送清单
+Colar	粘贴
+Colar texto	粘贴文字
+Buscar	搜索
+Pesquisar	搜索
+Buscar na ajuda	搜索帮助
+Limpar busca	清除搜索
+Filtrar esta lista	筛选此清单
+Produto, marca ou categoria	商品、品牌或类别
+Revisar	检查
+Revisar itens	检查商品
+Voltar à revisão	返回检查
+Possível repetição	可能重复
+Histórico	历史记录
+Compras anteriores	以往购物
+Próxima compra	下次购物
+Limpar lista	清空清单
+Limpar todos os itens	清空所有商品
+Excluir todos	全部删除
+Excluir produto	删除商品
+Excluir lista	删除清单
+Limpar toda a lista?	清空整个清单？
+Checklist	勾选框
+Categorias	类别
+Categoria	类别
+Subcategorias	子类别
+Subcategoria	子类别
+Organização	整理
+Inteligente	智能
+Manter grupos	保留分组
+Simples	简单
+Voz	语音
+Scanner	扫描
+Receitas	食谱
+Receita	食谱
+Ingredientes	食材
+Despensa	储藏室
+Consultas online	在线查询
+Notificações	通知
+Post-its e efeitos	便签和效果
+Post-its	便签
+Post-it	便签
+Mural	便签板
+Observação	备注
+Nova observação ou marca	添加备注或品牌
+Novo post-it	新建便签
+Colar post-it	贴上便签
+Remover post-it	移除便签
+Remover nota	删除备注
+Cor do post-it	便签颜色
+Cor selecionada	所选颜色
+Fixação	固定方式
+Fita	胶带
+Alfinete	图钉
+Clipe	回形针
+Nenhum	无
+Largura	宽度
+Altura mínima	最小高度
+Fonte	字体大小
+Inclinação	倾斜
+Animações	动画
+Colagem	粘贴效果
+Física	动态效果
+Balanço	摆动幅度
+Balançar	摇一摇
+Vibração	振动
+Sons	声音
+Dicas automáticas	自动提示
+Tamanho do mascote	吉祥物大小
+Volume da fala	语音音量
+Testar voz	测试语音
+Listas e compras	清单和购物
+Ajustes da lista	清单设置
+Aparência e atalhos	外观和快捷方式
+Rever boas-vindas	重看入门指南
+Mover para cima	上移
+Mover para baixo	下移
+Estoque baixo	库存不足
+Estoque ideal	目标库存
+Produto na despensa	储藏室商品
+Adicionar à despensa	加入储藏室
+Guardar na despensa	存入储藏室
+Remover da despensa	从储藏室移除
+Na despensa	储藏室中
+Na próxima compra	已在下次清单中
+Usar para reposição da despensa	用于补货
+Repor automaticamente ao atingir o mínimo	达到最低库存时自动补货
+Quantidade atual	现有数量
+Avisar em	提醒阈值
+Local	位置
+Geladeira	冰箱
+Freezer	冷冻室
+Lavanderia	洗衣房
+Banheiro	浴室
+Validade	保质期
+Definir validade	设置保质期
+Remover validade	移除保质期
+Avisar quantos dias antes?	提前几天提醒？
+Vencido	已过期
+Vence hoje	今天到期
+Vence em # dias	# 天后到期
+Cadastrar produto	登记商品
+O que você tem em casa?	家里有什么？
+Descontar o que já tenho	扣除已有库存
+Escanear	扫描
+Escanear novamente	再次扫描
+Ler código	扫描条码
+Digitar código	输入条码
+Código de barras	条形码
+Identificar produto	识别商品
+Lanterna	手电筒
+Permitir câmera	允许使用相机
+Catálogo local	本地目录
+Unidades	数量
+Ditar	听写
+Ditar lista	语音输入清单
+Falar	说话
+Continuar ditando	继续听写
+Texto reconhecido	识别的文字
+Limpar texto	清除文字
+Diga os produtos da lista	说出清单上的商品
+Clima	天气
+Clima e compras	天气和购物
+Cidade no Brasil	巴西城市
+Ver temperatura	查看气温
+Usar localização aproximada	使用大致位置
+Refrigerados por último	冷藏商品放最后
+Deixar refrigerados por último	冷藏商品放最后
+Consultando clima…	正在查询天气…
+Consultas online desativadas.	在线查询已关闭。
+# itens	# 件商品
+# de # comprados	已购 # / #
+# produtos · # alertas	商品 # · 提醒 #
+# porções	# 人份
+# itens adicionados	已添加 # 件
+# itens marcados. Os demais ficam na lista.	已勾选 # 件，其余保留在清单中。
+Busca: #	搜索：#
+Recolher #	收起 #
+Finalizar compra · #	完成购物 · #
+Total registrado: #	已记录总额：#
+Revisar # itens	检查 # 件商品
+Revisar · # itens	检查 · # 件
+Revisar # ingredientes	检查 # 种食材
+Nova lista: #. Confira os produtos e as marcações antes de importar.	新清单：#。导入前请核对商品和勾选状态。
+Destino: #. Toque em um item para editar.	目标清单：#。点按商品即可编辑。
+Remover #	移除 #
+Tirar #	移除 #
+Categoria · #	类别 · #
+Preço por # (R$)	每 # 价格 (R$)
+Os # itens de #, incluindo os post-its, serão removidos. As outras listas e a despensa não serão alteradas.	将删除 # 件商品及其在清单「#」中的便签。其他清单和库存不受影响。
+Próxima compra: #	下次购物：#
+Próxima compra · #	下次购物 · #
+Validade: #	到期日：#
+Diminuir #	减少 #
+Aumentar #	增加 #
+Adicionado a #	已添加到 #
+Informações sobre #	关于 #
+Sua lista está vazia.	清单为空。
+Nada pendente.	没有待购商品。
+Nenhum item encontrado.	未找到商品。
+Nenhuma compra finalizada.	暂无已完成的购物记录。
+Reutilizar na lista atual	在当前清单中重用
+Confirmar exclusão da lista	确认删除清单
+Digite ou cole aqui	在此输入或粘贴
+Uma linha por produto, sem categorias.	每行一个商品，不分类。
+Cadastrar manualmente	手动添加
+Importar como nova lista	导入为新清单
+Lista limpa	清单已清空
+Lista excluída	清单已删除
+Lista importada	清单已导入
+Compra finalizada	购物完成
+Ordem atualizada	顺序已更新
+Item atualizado	商品已更新
+Item adicionado	商品已添加
+Item excluído	商品已删除
+Produto removido	商品已移除
+Post-it removido	便签已移除
+Estoque atualizado	库存已更新
+Despensa atualizada	储藏室已更新
+Não foi possível salvar.	无法保存。
+Não foi possível abrir os dados. O arquivo foi preservado.	无法打开数据。文件已保留。
+Oi! Eu sou o ListAssistant.	你好！我是 ListAssistant。
+Ajudo com sua lista, economia e clima.	我帮你列清单、省钱和查看天气。
+Toque em mim para uma dica. No modo supermercado, eu desapareço.	点我获取提示。购物模式下我会隐藏。
+Abrir minha lista	打开我的清单
+Conhecer o CubeList	了解 CubeList
+Continuar sem o assistente	不使用助手，继续
+Fechar dica	关闭提示
+ListAssistant. Toque para ver uma dica.	ListAssistant。点按查看提示。
+ListAssistant. Repetir apresentação	ListAssistant。重播介绍
+Reveja o guia em Ajustes → Ajuda.	在设置 → 帮助中重看指南。
+Guia de boas-vindas	入门指南
+Conheça os recursos	了解功能
+Nenhum resultado.	没有结果。
+Boas-vindas ao CubeList!	欢迎使用 CubeList！
+Da receita ao mercado	从食谱到购物
+Deixe o app do seu jeito	个性化设置
+Toque no ⓘ para ver uma dica.	点按 ⓘ 查看提示。
+Digite ou cole: arroz 5 kg, leite 2 L, café.	输入或粘贴：5 千克大米，2 升牛奶，咖啡。
+Escaneie ou digite o código.	扫描或输入条码。
+Separe as compras por loja ou ocasião.	按商店或场合分组。
+Revise os ingredientes antes de adicionar.	添加前请检查食材。
+Controle o estoque e a validade.	跟踪库存和保质期。
+Anote a marca ou o sabor.	记录品牌或口味。
+Toque no produto para marcar.	点按商品即可勾选。
+Os produtos não marcados continuam na sua lista.	未勾选的商品保留在清单中。
+Salve as mudanças ao concluir.	完成后保存更改。
+Toque em “Adicionar à lista” para começar!	点按“添加到清单”开始！
+Toque no microfone para começar.	点按麦克风开始。
+Trecho salvo.	语音片段已保存。
+Ditado encerrado.	听写已结束。
+Ditado indisponível. Digite o texto.	无法听写。请手动输入。
+Alternativas	备选结果
+Trecho atualizado.	文字已更新。
+O serviço de voz do aparelho pode usar a internet.	语音服务可能使用网络。
+A imagem não é enviada.	图像不会发送。
+Câmera indisponível. Digite o código.	相机不可用。请输入条码。
+Aponte para o código de barras.	对准条形码。
+Digite os números do código.	输入条码数字。
+Informe o nome do produto.	输入商品名称。
+Consultando Open Food Facts…	正在查询 Open Food Facts…
+Open Food Facts · confira a embalagem	Open Food Facts · 请核对包装
+Informe uma cidade.	请输入城市。
+Cidade ou conexão indisponível.	城市或网络不可用。
+Open-Meteo · Localização só a pedido.	Open-Meteo · 仅按请求使用位置。
+O estoque ideal deve ser maior que o mínimo.	目标库存必须高于最低库存。
+Adicione um produto à lista para criar um post-it.	添加商品后即可创建便签。
+Ative Sons para ouvir o assistente.	开启声音即可听到助手。
+Notificações não autorizadas.	未允许通知。
+Remova um botão para adicionar outro.	移除一个按钮后再添加。
+Receita não encontrada.	未找到食谱。
+Use Wi-Fi ou pesquise em inglês.	请使用 Wi-Fi 或用英语搜索。
+Use Wi-Fi para baixar a tradução.	使用 Wi-Fi 下载翻译模型。
+Verifique a conexão.	检查网络连接。
+Traduzindo ingredientes e preparo…	正在翻译食材和步骤…
+Tradução parcial. Confira os trechos no original.	部分翻译。请核对原文。
+Tradução indisponível.	翻译不可用。
+Buscar na internet	在线搜索
+Pesquisando…	搜索中…
+Navegador indisponível.	浏览器不可用。
+Buscar receitas no navegador	在浏览器中搜索食谱
+Não disponível offline: #	离线不可用：#
+Resultados	结果
+Ver ingredientes	查看食材
+Buscar receita	查找食谱
+Disponíveis offline	可离线使用
+Diminuir porções	减少份数
+Aumentar porções	增加份数
+Tentar traduzir de novo	重新翻译
+Mostrar tradução	显示翻译
+Ver texto original	查看原文
+Ver receita original	打开原食谱
+Confira as medidas nas observações.	请在备注中核对用量。
+Ocultar preparo	隐藏步骤
+Ver dicas e modo de preparo	查看提示和做法
+Nenhum ingrediente disponível.	没有可添加的食材。
+Escolher outra receita	选择其他食谱
+Buscando receitas…	正在查找食谱…
+Preparando tradução…	准备翻译…
+Traduzindo os títulos…	正在翻译标题…
+Medida	用量
+Dica da receita	食谱提示
+Medida original	原始用量
+Dica da receita (original)	原食谱提示
+Quantidade não informada; confira a receita.	未注明用量，请查看食谱。
+Lasanha de carne moída	牛肉千层面
+Massa de lasanha	千层面片
+Carne moída	牛肉末
+Molho de tomate	番茄酱
+Muçarela	马苏里拉奶酪
+Presunto	火腿
+Cebola	洋葱
+Alho	大蒜
+Sal	盐
+A gosto	适量
+Sorvete de morango	草莓冰淇淋
+Morango	草莓
+Leite condensado	炼乳
+Creme de leite	奶油
+Chocolate	巧克力
+Manteiga	黄油
+Panqueca	煎饼
+Leite	牛奶
+Ovos	鸡蛋
+Farinha de trigo	小麦粉
+Confira se a massa precisa de pré-cozimento.	确认面片是否需预煮。
+Reserve uma parte para gratinar.	留一部分铺在表面烤至金黄。
+Prefira morangos maduros. Seque antes de congelar.	选用成熟草莓，冷冻前擦干。
+Deixe gelar antes de bater.	打发前冷藏。
+Use um pouco para untar as mãos.	用少量黄油涂抹双手。
+un.	个
+kg	千克
+g	克
+L	升
+ml	毫升
+pct.	包
+cx.	盒
+lata	罐
+pote	瓶
+dente	瓣
+maço	把
+garrafa	瓶装
+dz.	打
+Outros	其他
+Mercearia	食品杂货
+Hortifruti	果蔬
+Frios e laticínios	冷藏食品和乳品
+Açougue	肉类
+Peixaria	水产
+Congelados	冷冻食品
+Padaria	烘焙
+Limpeza	清洁用品
+Higiene	卫生用品
+Bebidas	饮料
+Pets	宠物用品
+Casa	家居
+Grãos	谷物
+Massas	意面
+Molhos	酱料
+Básicos	主食
+Frutas	水果
+Verduras e legumes	蔬菜
+Queijos e frios	奶酪和冷切肉
+Laticínios	乳品
+Carnes	肉类
+Peixes	鱼类
+Sobremesas	甜点
+Pratos	餐食
+Pães	面包
+Louças	餐具
+Roupas	衣物
+Pessoal	个人护理
+Não alcoólicas	无酒精饮料
+Outras	其他
+Cuidados	护理
+Utilidades	家用品
+Alimentação	宠物食品
+Localização aproximada	大致位置
+Brigadeiro	巴西巧克力球
+Tudo marcado!	全部已勾选！
+Você marcou os # itens. Quer finalizar a compra?	已勾选 # 件。结束购物吗？
+Falta só um	只剩一件
+Ainda falta #.	还差 #。
+Ver item	查看商品
+Progresso	进度
+Você já marcou # de #. Faltam #!	已勾选 # 件，共 # 件。还剩 # 件！
+A lista passou # do limite.	超出预算 #。
+Ver orçamento	查看预算
+Já tem # na lista. Quer conferir?	清单中已有 #。要检查吗？
+Conferir	检查
+Você tem # de # em casa.	家中有 # 的 #。
+Ver estoque	查看库存
+Frios e congelados	冷藏和冷冻食品
+Quer deixar os produtos refrigerados para o fim?	最后买冷藏商品吗？
+Organizar	排序
+Combina com a lista	搭配推荐
+Já tem # em casa?	家里有 # 吗？
+Preencha o preço para acompanhar seu limite.	输入价格以跟踪预算。
+Informar preço	输入价格
+Economia	省钱技巧
+Agora faz # °C. Confira o clima antes de sair.	现在 # °C。出门前查看天气。
+Está fazendo # °C. Deixe os frios e congelados para o fim das compras.	现在 # °C。最后购买冷藏和冷冻食品。
+Deixe os refrigerados e congelados para o fim das compras.	最后购买冷藏和冷冻食品。
+Há indicação de chuva. Leve um guarda-chuva.	预报有雨，请带伞。
+# °C agora.	现在 # °C。
+Tudo marcado! Use Finalizar compra para guardar o que você comprou.	已全部勾选！结束购物以保存记录。
+Sua lista passou do limite em #. Revise os itens antes de sair.	超出预算 #。出门前检查清单。
+Há produtos sem preço. Preencha os valores para comparar com seu orçamento.	补全价格以核对预算。
+Restam # do orçamento que você definiu.	剩余预算：#。
+Você já tem # de # na despensa. Confira se precisa de mais.	库存：# 的 #。还需要吗？
+Filtro de café	咖啡滤纸
+Esponja	海绵
+Feijão	豆子
+Creme dental	牙膏
+Condicionador	护发素
+Desodorante	止汗剂
+Vai fazer macarrão? Confira se já tem molho de tomate em casa.	做意面？看看有没有番茄酱。
+Se você coa o café, confira se ainda tem filtro.	检查咖啡滤纸是否够用。
+Vai lavar louça? Confira se a esponja ainda está boa.	检查洗碗海绵是否该换了。
+Para o pão, veja se já tem manteiga ou requeijão.	看看是否有黄油或奶油奶酪配面包。
+Vai fazer arroz com feijão? Confira o feijão na despensa.	看看有没有豆子配米饭。
+Confira se ainda tem creme dental.	看看牙膏是否够用。
+Confira o alho e a cebola para temperar o prato.	看看有没有大蒜和洋葱。
+Escolha bananas em pontos de maturação diferentes para a semana.	买些成熟度不同的香蕉。
+Compare o preço por quilo das frutas da estação.	比较时令水果的每公斤价格。
+Compare o preço por litro e o rendimento na embalagem.	比较每升价格和可使用次数。
+Veja se há espaço no freezer antes de comprar congelados.	买冷冻食品前检查冷冻室空间。
+Compare o preço por quilo ou litro. A embalagem maior nem sempre sai mais barata.	比较每公斤或每升价格。大包装不一定更便宜。
+Confira o que sobrou da última compra antes de decidir as quantidades.	先看剩余库存，再决定购买量。
+Uma lista pensada para facilitar sua vida!\nDesenvolvido por um brasileiro 🇧🇷\n\nCoded by Lucas Nunes :P	让生活更轻松的清单！\n由巴西开发者制作 🇧🇷\n\nCoded by Lucas Nunes :P
+Qual idioma você quer usar?	您想使用哪种语言？
+@Lista	点“添加到清单”输入或粘贴。点名称编辑，勾选已购商品。
+@Minhas listas	打开顶部菜单切换清单。可为每家店新建清单。
+@Nova lista	为清单命名，可设置预算并用于补货。
+@Opções da lista	点三点菜单设置预算、分享或打开工具和设置。
+@Editar lista e orçamento	更改名称或预算。启用价格并输入单价即可查看总额。
+@Adicionar à lista	输入或粘贴多项，如“2升牛奶，5公斤大米，咖啡”。添加前检查。
+@Colar texto	复制消息并粘贴到“添加到清单”，或分享至 CubeList。
+@Novo produto	输入名称、数量和单位。价格和备注可选。
+@Editar produto	退出购物模式后，点名称修改数量、价格或备注。
+@Revisar itens	点商品修改，点 X 移除。确认后才会添加。
+@Buscar	按商品、品牌、分类或备注搜索。点结果打开清单。
+@Modo supermercado	点一行勾选。筛选未购商品，退出后可编辑。
+@Finalizar compra	勾选已购商品并确认。未购商品保留，可将已购商品加入库存。
+@Adicionar à despensa	确认后将已勾选商品入库。无保质期的同类商品合并数量。
+@Compras anteriores	启用历史记录后打开“我的清单”，重用并检查以往购买。
+@Limpar lista	垃圾桶清除所有商品和便签，包括隐藏项，但保留清单。
+@Compartilhar	分享文本副本，不含价格、预算或库存。副本不会自动更新。
+@Voz	点“说话”口述商品，修改文本后检查。
+@Scanner	扫描或输入条码，添加前确认商品和数量。
+@Identificar produto	先查本地目录，启用联网查询后也可查 Open Food Facts。未找到时输入名称。
+@Receitas	选择本地菜谱或在线搜索。检查食材和便签中的用量。
+@Descontar o que já tenho	本地菜谱会扣除库存。在线菜谱需手动核对。
+@Despensa	用 + 和 − 调整库存。点商品设置保质期和库存限额。
+@Produto na despensa	设置最低量和目标量。现有 1 件，目标 3 件，则建议补 2 件。
+@Usar para reposição da despensa	在“编辑清单和预算”中选择补货清单。
+@Repor automaticamente ao atingir o mínimo	达到或低于最低量时补到目标量，不重复添加待购商品。
+@Validade	选择日期和提前提醒天数。启用通知以在应用外接收提醒。
+@ListAssistant	点助手获取提示。X 关闭气泡。可在设置中调整或关闭，购物时隐藏。
+@Dicas automáticas	提醒重复商品或超支。关闭后仅点击时提示。
+@CubeSmart	点助手的天气按钮或在清单菜单打开天气与购物。
+@Tamanho do mascote	调整助手大小。小屏幕上自动缩放。
+@Volume da fala	设置助手音量。调到零或关闭声音即可静音。
+@Clima e compras	输入巴西城市或请求大致位置。需开启联网查询。
+@Refrigerados por último	将冷藏商品移到末尾，冷冻商品排最后。不删除任何商品。
+@Consultas online	允许在线查询菜谱、天气和条码。安卓听写可能单独联网。
+@Notificações	开启库存不足和到期提醒。安卓可能延迟检查。
+@Ajustes	选择主题和功能。点 ⓘ 查看帮助。
+@Checklist	显示勾选框。购物模式始终支持勾选。
+@Categorias	按类别分组。非购物模式下点标题收起。
+@Subcategorias	先启用分类，再将分类细分为小组。
+@Organização	识别数量和单位。关闭后每行一个商品。
+@Inteligente	拆分商品并识别数量，如“2升牛奶，3个鸡蛋”。
+@Manter grupos	标题后加冒号，接下来每行一个商品。
+@Simples	每行作为一个商品，不解析数量。
+@Preços	输入单价，按数量计算总额。在清单选项中设预算。
+@Histórico	保存已完成的购物。关闭后停止记录，保留历史。
+@Post-its	用彩色便签记录品牌或口味。隐藏不会删除。
+@Mural	查看当前清单的便签。点 + 添加，点便签编辑。
+@Post-it	写下备注，选择样式并粘贴保存。
+@Cor do post-it	自动分配颜色。点颜色为此便签固定颜色。
+@Fixação	选择胶带、图钉、回形针或无装饰。仅改变外观。
+@Largura	便签越窄，文字换行越多。
+@Altura mínima	文字较多时便签会自动增高。
+@Fonte	只调整此便签的字号。
+@Inclinação	向左或向右旋转。零度为水平。
+@Animações	控制界面、助手、便签和礼花动画。
+@Colagem	先启用动画，再显示新便签的粘贴效果。
+@Física	开启动画后便签随手机移动。可在便签墙测试。
+@Balanço	数值越大，便签摇摆越明显。
+@Vibração	设备支持时，勾选或取消勾选时振动。
+@Sons	启用音效和助手声音。确认购物后播放完成音效。
+@Aparência	纸张为浅色，深色为石墨灰，AMOLED 为纯黑。
+@Barra inferior	最多选六个快捷方式。箭头排序，X 只移除快捷方式。
+@Mostrar barra	在清单、库存和便签墙显示快捷方式。隐藏时用菜单。
+@Nomes dos botões	在图标下显示快捷方式名称。
+@Estilo da barra	悬浮为椭圆形，圆角为圆弧边缘，简约无边框和阴影。
+@Restaurar padrão	恢复快捷方式、顺序和样式。其他设置及清单不变。
+@Sobre	查看安装版本和开发者信息。

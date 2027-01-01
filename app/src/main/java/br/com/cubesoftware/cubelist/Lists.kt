@@ -159,6 +159,7 @@ import androidx.compose.ui.text.style.TextDecoration
             }
             if(i.price>0 && p.on("Preços"))Label(money(i.price*i.qty))
             if(i.recipe.isNotBlank())Label(i.recipe,raw=true)
+            if(i.googleTranslated)GoogleTranslationBadge()
             if(p.on("Post-its") && shopping && i.notes.isNotEmpty()){
                 Label(i.notes.joinToString(" · "){it.text},Modifier.padding(top=4.dp),raw=true)
             }else if(p.on("Post-its"))i.notes.forEach{ n->Paper(i,n) }
@@ -326,6 +327,7 @@ fun App.changeOrder(){
             Row(verticalAlignment=Alignment.CenterVertically){
                 Column(Modifier.weight(1f).clickable{sound("click");editItem(item,true)}.padding(vertical=7.dp)){
                     Text((if(item.checked)"✓ " else "")+"${item.name} · ${LocalLanguage.current.amount(item.qty,item.unit)}",fontWeight=FontWeight.Medium)
+                    if(item.googleTranslated)GoogleTranslationBadge()
                     val language=LocalLanguage.current
                     Label(listOf(item.cat,item.sub).filter{it.isNotBlank()}.joinToString(" · "){language.text(it)})
                     if(p.on("Post-its"))item.notes.forEach{n->

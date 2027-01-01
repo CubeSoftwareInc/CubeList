@@ -469,7 +469,12 @@ Qual idioma você quer usar?	Quelle langue souhaitez-vous utiliser ?
 @Voz	Touchez Parler, dictez, corrigez et vérifiez.
 @Scanner	Scannez ou saisissez le code. Vérifiez le produit et la quantité avant l’ajout.
 @Identificar produto	Cherchez dans le catalogue local et, en ligne, dans Open Food Facts. Saisissez le nom manquant.
-@Receitas	Choisissez une recette locale ou cherchez en ligne. Vérifiez les ingrédients et les mesures dans les notes.
+@Receitas	Choisissez une recette locale ou cherchez en ligne. Vérifiez les ingrédients et les mesures dans les notes. CubeList utilise Google Traduction pour traduire les recettes en ligne sur votre appareil.
+Pesquisar e traduzir com o Google	Rechercher et traduire avec Google
+Traduzir com o Google	Traduire avec Google
+Mostrar tradução do Google	Afficher la traduction de Google
+Google Tradutor	Google Traduction
+Tradução automática pelo Google Tradutor	Traduction automatique par Google Traduction
 @Descontar o que já tenho	Les recettes locales déduisent le stock. Vérifiez les recettes en ligne à la main.
 @Despensa	Ajustez avec + et −. Touchez un produit pour la date limite et les seuils.
 @Produto na despensa	Fixez un minimum et une cible. Si vous avez 1 et voulez 3, la suggestion est de 2.

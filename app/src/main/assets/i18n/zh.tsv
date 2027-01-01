@@ -469,7 +469,12 @@ Qual idioma você quer usar?	您想使用哪种语言？
 @Voz	点“说话”口述商品，修改文本后检查。
 @Scanner	扫描或输入条码，添加前确认商品和数量。
 @Identificar produto	先查本地目录，启用联网查询后也可查 Open Food Facts。未找到时输入名称。
-@Receitas	选择本地菜谱或在线搜索。检查食材和便签中的用量。
+@Receitas	选择本地菜谱或在线搜索。检查食材和便签中的用量。 CubeList 使用 Google 翻译在您的设备上翻译在线食谱。
+Pesquisar e traduzir com o Google	搜索并使用 Google 翻译
+Traduzir com o Google	使用 Google 翻译
+Mostrar tradução do Google	显示 Google 翻译结果
+Google Tradutor	Google 翻译
+Tradução automática pelo Google Tradutor	由 Google 翻译自动翻译
 @Descontar o que já tenho	本地菜谱会扣除库存。在线菜谱需手动核对。
 @Despensa	用 + 和 − 调整库存。点商品设置保质期和库存限额。
 @Produto na despensa	设置最低量和目标量。现有 1 件，目标 3 件，则建议补 2 件。

@@ -23,7 +23,7 @@ data class Note(val text:String, val color:Int=0, val w:Int=184, val h:Int=72, v
     val font:Int=14, val pin:String="Fita",val id:String=uid(),val manualColor:Boolean=false)
 data class Item(val name:String, val qty:Double=1.0, val unit:String="un.",val cat:String="Outros",
     val sub:String="",val notes:List<Note> = emptyList(),val checked:Boolean=false,
-    val price:Double=0.0, val code:String="",val recipe:String="",val id:String=uid()) {
+    val price:Double=0.0, val code:String="",val recipe:String="",val id:String=uid(),val googleTranslated:Boolean=false) {
     fun same(other:Item) = key(name)==key(other.name) && (code.isEmpty() || other.code.isEmpty() || code==other.code)
     fun addNote(s:String,color:Int=0) = if(s.isBlank())this else copy(notes=notes+Note(s.trim(),color))
 }
@@ -112,9 +112,9 @@ fun j(vararg args:Pair<String,Any>) = JSONObject().apply{args.forEach{put(it.fir
 fun Note.json()=j("text" to text,"c" to color,"w" to w,"h" to h,"rot" to tilt,"font" to font,"pin" to pin,"id" to id,"manualColor" to manualColor)
 fun JSONObject.note()=Note(getString("text"),getInt("c"),getInt("w"),getInt("h"),getInt("rot"),getInt("font"),getString("pin"),getString("id"),optBoolean("manualColor",false))
 fun Item.json() = j("name" to name,"qty" to qty,"unit" to unit,"cat" to cat,"sub" to sub,"notes" to JSONArray(notes.map{it.json()}),
-    "checked" to checked,"price" to price,"code" to code,"recipe" to recipe,"id" to id)
+    "checked" to checked,"price" to price,"code" to code,"recipe" to recipe,"id" to id,"googleTranslated" to googleTranslated)
 fun JSONObject.item()=Item(getString("name"),getDouble("qty"),getString("unit"),getString("cat"),getString("sub"),
-    list("notes").map{it.note()},getBoolean("checked"),getDouble("price"),getString("code"),getString("recipe"),getString("id"))
+    list("notes").map{it.note()},getBoolean("checked"),getDouble("price"),getString("code"),getString("recipe"),getString("id"),optBoolean("googleTranslated",false))
 fun Shopping.json()=j("defaultTitle" to defaultTitle,"name" to name,"items" to JSONArray(items.map{it.json()}),"budget" to budget,"id" to id)
 fun JSONObject.shopping()=Shopping(getString("name"),list("items").map{it.item()},getDouble("budget"),getString("id"),optBoolean("defaultTitle",false))
 fun StateData.encode():String {

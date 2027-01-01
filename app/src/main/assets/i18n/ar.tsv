@@ -469,7 +469,12 @@ Qual idioma você quer usar?	ما اللغة التي تريد استخدامه�
 @Voz	اضغط على التحدث وأملِ المنتجات ثم صحح النص وراجعه.
 @Scanner	امسح الرمز أو أدخله. تحقق من المنتج والكمية قبل الإضافة.
 @Identificar produto	ابحث محليًا وفي Open Food Facts عند تفعيل البحث عبر الإنترنت. أدخل الاسم إذا لم يظهر.
-@Receitas	اختر وصفة محلية أو ابحث عبر الإنترنت. راجع المكونات والمقادير في الملاحظات.
+@Receitas	اختر وصفة محلية أو ابحث عبر الإنترنت. راجع المكونات والمقادير في الملاحظات. يستخدم CubeList ترجمة Google لترجمة الوصفات على الإنترنت على جهازك.
+Pesquisar e traduzir com o Google	البحث والترجمة باستخدام Google
+Traduzir com o Google	الترجمة باستخدام Google
+Mostrar tradução do Google	عرض ترجمة Google
+Google Tradutor	ترجمة Google
+Tradução automática pelo Google Tradutor	ترجمة آلية باستخدام ترجمة Google
 @Descontar o que já tenho	تخصم الوصفات المحلية المتاح في المخزون. راجع وصفات الإنترنت يدويًا.
 @Despensa	عدّل المخزون بـ + و−. اضغط المنتج لتحديد الصلاحية والحدود.
 @Produto na despensa	حدد الحد الأدنى والهدف. إذا كان لديك 1 وتريد 3 فالمقترح 2.

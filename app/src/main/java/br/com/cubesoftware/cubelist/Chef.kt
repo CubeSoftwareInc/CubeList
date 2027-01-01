@@ -1,9 +1,9 @@
 package br.com.cubesoftware.cubelist
 
-data class Recipe(val name:String,val portions:Int,val ingredients:List<Item>,val source:String="",val instructions:String="",val translated:Boolean=false) {
+data class Recipe(val name:String,val portions:Int,val ingredients:List<Item>,val source:String="",val instructions:String="",val translated:Boolean=false,val googleTranslated:Boolean=false) {
     fun forPeople(count:Int) = ingredients.map{
         val scaled=it.qty*count/portions
-        it.copy(id=uid(),recipe=name,qty=if(source.isBlank() && it.unit in listOf("un.","dente","lata","cx.")) kotlin.math.ceil(scaled) else scaled)
+        it.copy(id=uid(),recipe=name,googleTranslated=googleTranslated,qty=if(source.isBlank() && it.unit in listOf("un.","dente","lata","cx.")) kotlin.math.ceil(scaled) else scaled)
     }
 }
 private fun ingredient(name:String,qty:Double,unit:String,tip:String="",color:Int=0)=identify(name).copy(qty=qty,unit=unit).addNote(tip,color)

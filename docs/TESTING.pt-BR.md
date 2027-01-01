@@ -24,6 +24,8 @@ Use um aparelho ou emulador com **dados fictícios**. Não desinstale a versão 
 - [ ] Consulte um código de barras não cadastrado. Edite o nome enquanto a busca está em andamento e confira se a edição é preservada.
 - [ ] Busque uma cidade brasileira. Confira a opção de localização aproximada apenas quando solicitada. Repita com a permissão negada.
 - [ ] Busque uma receita em português. Com Wi-Fi, teste o download do modelo de tradução. Compare as unidades com o original e confira os créditos do provedor.
+- [ ] Confira o selo do Google ao lado dos títulos traduzidos e na receita, no preparo e na revisão dos ingredientes. Alterne entre original e tradução. Adicione à lista, reabra o app e confira o selo nos novos itens traduzidos. Repita com o tema escuro.
+- [ ] Em inglês e em receitas locais, confirme que não há selo de tradução automática. Em Ajuda → Receitas, confira o crédito e o link do Google Tradutor.
 - [ ] Confira o fluxo sem rede, inclusive durante a consulta. O usuário deve poder cancelar ou retornar sem perder a lista.
 
 ## Atualização

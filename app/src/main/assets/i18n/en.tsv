@@ -469,7 +469,12 @@ Qual idioma você quer usar?	Which language would you like to use?
 @Voz	Tap Speak, dictate items, edit the text and review.
 @Scanner	Scan or type the barcode. Check item and quantity before adding.
 @Identificar produto	Search the local catalog and, if online lookups are on, Open Food Facts. Enter missing names.
-@Receitas	Choose a local recipe or search online. Review ingredients and check measurements in notes.
+@Receitas	Choose a local recipe or search online. Review ingredients and check measurements in notes. CubeList uses Google Translate to translate online recipes on your device.
+Pesquisar e traduzir com o Google	Search and translate with Google
+Traduzir com o Google	Translate with Google
+Mostrar tradução do Google	Show Google translation
+Google Tradutor	Google Translate
+Tradução automática pelo Google Tradutor	Automatic translation by Google Translate
 @Descontar o que já tenho	Local recipes subtract available stock. Check online recipes manually.
 @Despensa	Use + and − to adjust stock. Tap a product for expiry and stock limits.
 @Produto na despensa	Set a minimum and target. If you have 1 and want 3, the app suggests 2.

@@ -469,7 +469,12 @@ Qual idioma você quer usar?	आप कौन सी भाषा इस्त�
 @Voz	बोलें दबाएँ, सामान बताएँ, पाठ सुधारें और जाँचें।
 @Scanner	बारकोड स्कैन करें या लिखें। जोड़ने से पहले सामान और मात्रा देखें।
 @Identificar produto	स्थानीय सूची और ऑनलाइन होने पर Open Food Facts में खोजें। नाम न मिले तो लिखें।
-@Receitas	स्थानीय रेसिपी चुनें या ऑनलाइन खोजें। सामग्री और नोट में मात्रा जाँचें।
+@Receitas	स्थानीय रेसिपी चुनें या ऑनलाइन खोजें। सामग्री और नोट में मात्रा जाँचें। CubeList आपके डिवाइस पर ऑनलाइन रेसिपी का अनुवाद करने के लिए Google अनुवाद का इस्तेमाल करता है।
+Pesquisar e traduzir com o Google	खोजें और Google से अनुवाद करें
+Traduzir com o Google	Google से अनुवाद करें
+Mostrar tradução do Google	Google का अनुवाद दिखाएँ
+Google Tradutor	Google अनुवाद
+Tradução automática pelo Google Tradutor	Google अनुवाद से किया गया स्वचालित अनुवाद
 @Descontar o que já tenho	स्थानीय रेसिपी में स्टॉक घटता है। ऑनलाइन रेसिपी खुद जाँचें।
 @Despensa	स्टॉक बदलने के लिए + और − दबाएँ। वस्तु पर तिथि और सीमा तय करें।
 @Produto na despensa	न्यूनतम और लक्ष्य तय करें। 1 है और 3 चाहिए तो सुझाव 2 होगा।
